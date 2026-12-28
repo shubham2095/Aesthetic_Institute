@@ -2,9 +2,11 @@ node_modules/
 dist/
 old/
 *.zip
+*.log
 .env
 .env.*
 !.env.example
-*.log
-server/public/uploads/media/
+architecture.md
 plan.md
+
+*.sql

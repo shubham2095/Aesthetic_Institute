@@ -1,44 +1,77 @@
 # Aesthetic Institute of India
 
-Website, admin panel and API.
+Website, admin panel and API in one project.
 
 | Folder | What it is | Built with |
 |---|---|---|
-| `client/` | Public website | React 19, Vite, Tailwind CSS 4, React Router, Swiper, Motion |
-| `admin/` | Admin panel, served at `/admin` | React 19, Vite, Tailwind CSS 4, Recharts, Quill |
-| `server/` | API, served at `/api` | Node.js, Express 5, MySQL, Zod, JWT login |
+| `client/` | One React app: the public website, and the admin panel at `/admin` | React 19, Vite, Tailwind CSS 4, React Router |
+| `server/` | API at `/api`, pictures and videos at `/uploads` | Node.js, Express 5, Sequelize, MySQL |
+
+All pictures, videos and website data are stored in MySQL. See [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## Run on your computer
 
 Needs Node.js 22.22 or newer and MySQL (XAMPP is fine; start MySQL first).
 
+Install both sets of packages:
+
 ```powershell
 npm install
 ```
 
-Create `server/.env` from `server/.env.example` and set `JWT_SECRET` to any random text of 32 characters or more. Skip this if `server/.env` already exists.
+```powershell
+npm install --prefix client
+```
+
+Copy `.env.example` to `.env` and set `JWT_SECRET` to any random text of 32 characters or more. Skip this if `.env` already exists.
+
+Create the database and load the website's content, pictures and videos:
 
 ```powershell
 npm run db:setup
 ```
 
-This creates the `aesthetic_institute` database and fills empty tables with the current site content.
+Create your admin login:
 
 ```powershell
 npm run admin:create -- you@example.com "Your Name"
 ```
 
-It asks for a password of at least 10 characters. Run it again with the same email to change the password.
+It asks for a password of at least 10 characters (visible while you type). Run it again with the same email to change the password.
 
 ```powershell
 npm run dev
 ```
 
 - Website: http://localhost:5173
-- Admin: http://localhost:5174/admin/
+- Admin: http://localhost:5173/admin
 - API: http://localhost:5000/api
 
-## Run as one app (live server)
+## Database commands
+
+| Command | What it does |
+|---|---|
+| `npm run db:create` | Creates the empty database |
+| `npm run db:migrate` | Creates or updates the tables |
+| `npm run db:seed` | Loads the starting content. Each file runs once per database, so your edits are not overwritten |
+| `npm run db:setup` | All three above |
+| `npm run db:reset` | **Deletes every table**, including leads, certificates, uploads and admin logins, then loads the starting content. Blocked when `NODE_ENV=production` |
+
+## Back up
+
+The database holds everything, so one file is a full backup:
+
+```powershell
+C:\xampp\mysql\bin\mysqldump.exe --host=127.0.0.1 -u root --hex-blob aesthetic_institute --result-file=site-backup.sql
+```
+
+## Put it on a live server
+
+Set these variables on the server: `NODE_ENV=production`, `CLIENT_URL=https://your-domain`, the `DB_` details and a new `JWT_SECRET`. For the first start, also set `RUN_MIGRATIONS=true` and `RUN_SEEDS=true` if you cannot run commands there.
+
+```powershell
+npm install
+```
 
 ```powershell
 npm run build
@@ -48,8 +81,4 @@ npm run build
 npm start
 ```
 
-The website, `/admin` and `/api` are then all served on port 5000.
-
-On the live server set `NODE_ENV=production`, `SITE_URL=https://your-domain`, the MySQL details and a new `JWT_SECRET` in `server/.env`.
-
-Uploaded files are saved in `server/public/uploads/media` unless the Cloudinary settings are filled in. That folder is not in Git, so back it up and keep it when you redeploy.
+The website, `/admin`, `/api` and `/uploads` are then all served by that one process.

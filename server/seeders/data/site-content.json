@@ -1,0 +1,2608 @@
+{
+ "pages/Alumni": {
+  "alumni": "Alumni",
+  "our_graduates_are_now_leading": "Our graduates are now leading aesthetic professionals across India and beyond, trained with clinical precision and a passion for transformative care."
+ },
+ "pages/BlogDetail": {
+  "entry_not_located": "Entry Not Located",
+  "back_to_clinical_journal": "BACK TO CLINICAL JOURNAL",
+  "continue_reading": "Continue Reading",
+  "discover_more": "Discover More",
+  "knowledge": "Knowledge",
+  "complete_archive": "Complete Archive",
+  "recently_published": "Recently Published",
+  "the_clinical_journal_you_re": "The clinical journal you're looking for doesn't exist."
+ },
+ "pages/Blogs": {
+  "knowledge_insights": "Knowledge & Insights",
+  "aesthetic": "Aesthetic",
+  "journal": "Journal",
+  "explore_all_articles": "Explore All Articles",
+  "aii": "AII",
+  "BLOG_HIGHLIGHTS": [
+   {
+    "label": "Expert Clinical Insights"
+   },
+   {
+    "label": "Evidence-Based Articles"
+   },
+   {
+    "label": "Aesthetic Medicine Updates"
+   }
+  ],
+  "blogs": "Blogs",
+  "clinical": "Clinical",
+  "stay_informed_with_expert_articles": "Stay informed with expert articles, training insights, and the latest advances in aesthetic medicine curated by our faculty and clinical team.",
+  "clinical_insights": "Clinical Insights"
+ },
+ "pages/Careers": {
+  "CAREER_HIGHLIGHTS": [
+   {
+    "label": "Clinical-First Culture"
+   },
+   {
+    "label": "Real Growth Pathways"
+   },
+   {
+    "label": "Collaborative Team"
+   }
+  ],
+  "CAREER_REASONS": [
+   {
+    "title": "Clinical Excellence",
+    "desc": "Work alongside practitioners who set the standard in aesthetic medicine education, with mentorship built into every role."
+   },
+   {
+    "title": "Real Growth Pathways",
+    "desc": "Clear paths to grow — from certifications to leadership, we invest in the people who help us grow."
+   },
+   {
+    "title": "Collaborative Team",
+    "desc": "A close-knit, supportive team where every department works together toward the same clinical mission."
+   },
+   {
+    "title": "5000+ Alumni Impact",
+    "desc": "Be part of a team whose work has shaped the careers of thousands of aesthetic practitioners across India."
+   }
+  ],
+  "CAREER_ROLES": [
+   {
+    "title": "Training & Faculty",
+    "desc": "Clinical trainers, subject-matter experts, and program mentors for our certificate and diploma courses."
+   },
+   {
+    "title": "Front Desk & Patient Care",
+    "desc": "Coordinators and support staff who manage enrollments, scheduling, and the on-campus experience."
+   },
+   {
+    "title": "Marketing & Growth",
+    "desc": "Content, social media, and outreach roles helping us reach the next generation of practitioners."
+   },
+   {
+    "title": "Operations & Admin",
+    "desc": "Operations, counselling, and administrative roles that keep the institute running smoothly."
+   }
+  ],
+  "careers": "Careers",
+  "job": "Job",
+  "join_a_team_that_s": "Join a team that's redefining aesthetic education in India. We're always looking for passionate clinicians, educators, and professionals to grow with us.",
+  "why_aesthetic_institute_of_india": "Why Aesthetic Institute of India",
+  "build_your_career": "Build Your Career",
+  "with_purpose": "With Purpose",
+  "where_you_could_fit": "Where You Could Fit",
+  "teams_we_re": "Teams We're",
+  "always_growing": "Always Growing",
+  "we_don_t_always_have": "We don't always have an open req posted for every team — reach out and we'll let you know what's available.",
+  "apply_via_whatsapp": "Apply via WhatsApp",
+  "don_t_see_the": "Don't See the",
+  "right_fit": "Right Fit?",
+  "send_us_your_cv_anyway": "Send us your CV anyway. We're always open to meeting people who care about clinical education as much as we do.",
+  "apply_on_whatsapp": "Apply on WhatsApp",
+  "href_aestheticinstituteindia_gmail_com_subjec": "mailto:aestheticinstituteindia@gmail.com?subject=Career%20Application",
+  "email_your_cv": "Email Your CV"
+ },
+ "pages/CourseDetail": {
+  "loading_excellence": "Loading Excellence…",
+  "discovery_error": "Discovery Error",
+  "course_not_found": "Course Not Found",
+  "return_to_courses": "Return to Courses",
+  "specialized_fellowship_track": "Specialized Fellowship Track",
+  "this_course_is_part_of": "This course is part of the",
+  "mfa_course_master_fellowship_in": "MFA Course (Master Fellowship in Facial Aesthetics)",
+  "view_full_mfa_program": "View Full MFA Program",
+  "modular_specialization_tracks": "Modular Specialization Tracks",
+  "courses_included_under": "Courses Included Under",
+  "participants_can_enroll_in_the": "Participants can enroll in the comprehensive 11-day master training or attend individual hands-on certifications with live patients."
+ },
+ "pages/Courses": {
+  "5000": "5000+",
+  "successful_graduates": "Successful Graduates",
+  "discover": "Discover.",
+  "learn": "Learn.",
+  "flourish": "Flourish.",
+  "academic_excellence": "Academic Excellence",
+  "our": "Our",
+  "signature": "Signature",
+  "educational_programs": "Educational Programs",
+  "transforming_practitioners_into": "\"Transforming practitioners into",
+  "masters": "masters",
+  "of_aesthetic_science_through_rigorous": "of aesthetic science through rigorous training.\"",
+  "can_t_find_what_you": "Can't find what you're looking for?",
+  "download_full_prospectus": "Download Full Prospectus",
+  "your_path_to_professional_brilliance": "Your Path to Professional Brilliance",
+  "browse_our_curated_selection_of": "Browse our curated selection of aesthetic courses, meticulously designed to provide you with the knowledge, skills, and confidence to excel in your chosen field.",
+  "explore_programs": "Explore Programs"
+ },
+ "pages/Faccon": {
+  "0": "0",
+  "2027": "2027",
+  "loading_conference": "Loading conference…",
+  "try_again": "Try again",
+  "back_to_home": "Back to home",
+  "join_now": "Join now",
+  "explore_program": "Explore program",
+  "list_people_inspired": [
+   {
+    "label": "People inspired"
+   },
+   {
+    "label": "Speakers"
+   },
+   {
+    "label": "Brands"
+   },
+   {
+    "label": "CDE"
+   }
+  ],
+  "what_is": "What is",
+  "signature_experience": "Signature Experience",
+  "india_s_premier": "India’s premier",
+  "aesthetics_summit": "aesthetics summit",
+  "about": "About",
+  "vision": "Vision",
+  "scientific_sessions": [
+   "Scientific sessions",
+   "Hands-on workshops"
+  ],
+  "hosted_by": "Hosted by",
+  "premium_learning_tracks": "Premium Learning Tracks",
+  "what_s": "What’s",
+  "inside": "inside",
+  "who_is": "Who is",
+  "for": "for?",
+  "list": "list",
+  "listitem": "listitem",
+  "why": "Why",
+  "attend": "attend",
+  "elite_clinical_mentors": "Elite Clinical Mentors",
+  "clinical": "Clinical",
+  "workshop": "workshop",
+  "faculty": "faculty",
+  "list_2024": [
+   {
+    "year": "2024",
+    "folder": "Web-Site-Faccon-2024",
+    "images": [
+     "C0012T01.JPG",
+     "C0045T01.JPG",
+     "SHIV4184.JPG",
+     "SHIV4184.JPG",
+     "SHIV4195.JPG",
+     "SHIV4211.JPG",
+     "SHIV4225.JPG",
+     "SHIV4254.JPG",
+     "SHIV4263.JPG",
+     "SHIV4269.JPG",
+     "SHIV4317.JPG",
+     "SHIV4320.JPG",
+     "SHIV4325.JPG",
+     "SHIV4331.JPG",
+     "SHIV4336.JPG",
+     "SHIV4338.JPG",
+     "SHIV4348.JPG"
+    ]
+   },
+   {
+    "year": "2025",
+    "folder": "Web-Site-Faccon-2025",
+    "images": [
+     "C0010T01.JPG",
+     "C0012T01.JPG",
+     "C0013T01.JPG",
+     "C0014T01.JPG",
+     "C0019T01 (2).JPG",
+     "C0051T01.JPG",
+     "DSC00945.JPG",
+     "IMG_1863.JPG",
+     "IMG_1893.JPG",
+     "IMG_1908.JPG",
+     "IMG_1913.JPG",
+     "IMG_1916.JPG",
+     "_ANA1337.JPG",
+     "_ANA1404.JPG",
+     "_ANA1417.JPG",
+     "_ANA1615.JPG"
+    ]
+   },
+   {
+    "year": "2026",
+    "folder": "Web-Site-Faccon-2026",
+    "images": [
+     "DSC04470.JPG",
+     "DSC04515.JPG",
+     "DSC04526.JPG",
+     "DSC04555.JPG",
+     "DSC04568.JPG",
+     "DSC04572.JPG",
+     "DSC04604.JPG",
+     "DSC04762.JPG",
+     "DSC04847.JPG",
+     "DSC04893.JPG",
+     "DSC04916.JPG",
+     "DSC05060.JPG",
+     "DSC05065.JPG",
+     "DSC05404.JPG",
+     "DSC05805.JPG",
+     "DSC05601.JPG",
+     "DSC05587.JPG",
+     "DSC05623.JPG",
+     "DSC05630.JPG",
+     "_18A9007.JPG"
+    ]
+   }
+  ],
+  "practical_masterclass_tracks": "Practical Masterclass Tracks",
+  "workshops": "Workshops &",
+  "add_ons": "add-ons",
+  "each": "each",
+  "usd": "USD",
+  "summit_experience_timeline": "Summit Experience Timeline",
+  "happening": "happening",
+  "event_week_see_you_at": "Event week — see you at",
+  "reserve_your_seat": "Reserve your seat",
+  "priority_registration": "Priority Registration",
+  "reserve_your_faccon_seat_with": "Reserve your FACCON seat with premium support",
+  "register_now": "Register Now",
+  "href_919625243100": "tel:+919625243100",
+  "talk_to_advisor": "Talk to Advisor",
+  "prefer_a_human": "Prefer a human?",
+  "contact_the_institute": "Contact the institute",
+  "thank_you_we_ll_contact": "Thank you — we’ll contact you shortly.",
+  "full_name": [
+   "name",
+   "Full Name",
+   "text"
+  ],
+  "email_address": [
+   "email",
+   "Email Address",
+   "email"
+  ],
+  "phone_number_10_digits": [
+   "phone",
+   "Phone Number (10 Digits)",
+   "tel"
+  ],
+  "professional_title": [
+   "title",
+   "Professional Title",
+   "text"
+  ],
+  "select_your_category": "Select Your Category",
+  "doctor": "Doctor",
+  "medical_student": "Medical Student",
+  "industry_professional": "Industry Professional",
+  "list_expected_attendees": [
+   {
+    "label": "Expected attendees"
+   },
+   {
+    "label": "Global speakers"
+   },
+   {
+    "label": "Industry partners"
+   },
+   {
+    "label": "CDE"
+   }
+  ],
+  "you_might_be_wondering": "You might be wondering",
+  "back_to_aesthetic_institute_of": "← Back to Aesthetic Institute of India",
+  "registration_closing_soon": "Registration Closing Soon",
+  "last_few_seats_left": "Last Few Seats Left",
+  "register_for": "Register for",
+  "fill_in_your_details_to": "Fill in your details to secure your spot",
+  "registration_received": "Registration Received!",
+  "thank_you_for_registering_our": "Thank you for registering. Our team will contact you shortly with the next steps.",
+  "close": "Close",
+  "could_not_load_conference_details": "Could not load conference details."
+ },
+ "pages/PrivacyPolicy": {
+  "privacy": "Privacy",
+  "this_privacy_policy_describes_our": "This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.",
+  "we_use_your_personal_data": "We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy.",
+  "interpretation_and": "Interpretation and",
+  "interpretation": "Interpretation",
+  "the_words_of_which_the": "The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.",
+  "definitions": "Definitions",
+  "for_the_purposes_of_this": "For the purposes of this Privacy Policy:",
+  "list_account": [
+   {
+    "title": "Account",
+    "content": "means a unique account created for You to access our Service or parts of our Service."
+   },
+   {
+    "title": "Affiliate",
+    "content": "means an entity that controls, is controlled by or is under common control with a party, where \"control\" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority."
+   },
+   {
+    "title": "Company",
+    "content": "(referred to as either \"the Company\", \"We\", \"Us\" or \"Our\" in this Agreement) refers to Aesthetic Institute Of India, AE-192, Shalimar Bagh Delhi 110088."
+   },
+   {
+    "title": "Cookies",
+    "content": "are small files that are placed on Your computer, mobile device or any other device by a website, containing the details of Your browsing history on that website among its many uses."
+   },
+   {
+    "title": "Country",
+    "content": "refers to: Delhi, India"
+   },
+   {
+    "title": "Device",
+    "content": "means any device that can access the Service such as a computer, a cellphone or a digital tablet."
+   },
+   {
+    "title": "Personal Data",
+    "content": "is any information that relates to an identified or identifiable individual."
+   },
+   {
+    "title": "Service",
+    "content": "refers to the Website."
+   },
+   {
+    "title": "Service Provider",
+    "content": "means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service or to assist the Company in analyzing how the Service is used."
+   },
+   {
+    "title": "Usage Data",
+    "content": "refers to data collected automatically, either generated by the use of the Service or from the Service infrastructure itself (for example, the duration of a page visit)."
+   },
+   {
+    "title": "Website",
+    "content": "refers to Aesthetic Institute Of India, accessible from its official domain."
+   },
+   {
+    "title": "You",
+    "content": "means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable."
+   }
+  ],
+  "collecting_and_using_your": "Collecting and Using Your",
+  "types_of_data_collected": "Types of Data Collected",
+  "personal_data": "Personal Data",
+  "while_using_our_service_we": "While using Our Service, We may ask You to provide Us with certain personally identifiable information that can be used to contact or identify You. Personally identifiable information may include, but is not limited to:",
+  "list_email_address": [
+   {
+    "content": "Email address"
+   },
+   {
+    "content": "First name and last name"
+   },
+   {
+    "content": "Phone number"
+   },
+   {
+    "content": "Address, State, City, ZIP"
+   }
+  ],
+  "usage_data": "Usage Data",
+  "usage_data_is_collected_automatically": "Usage Data is collected automatically when using the Service.",
+  "usage_data_may_include_information": "Usage Data may include information such as Your Device's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that You visit, the time and date of Your visit, the time spent on those pages, unique device identifiers and other diagnostic data.",
+  "when_you_access_the_service": "When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data.",
+  "tracking_technologies": "Tracking Technologies",
+  "we_use_cookies_and_similar": "We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service.",
+  "cookies_or_browser_cookies": "Cookies or Browser Cookies",
+  "a_cookie_is_a_small": "A cookie is a small file placed on Your Device. You can instruct Your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if You do not accept Cookies, You may not be able to use some parts of our Service.",
+  "web_beacons": "Web Beacons",
+  "certain_sections_of_our_service": "Certain sections of our Service and our emails may contain small electronic files known as web beacons that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics.",
+  "types_of_cookies_we_use": "Types of Cookies We Use",
+  "list_necessary_essential_cookies": [
+   {
+    "title": "Necessary / Essential Cookies",
+    "admin": "Us",
+    "purpose": "These Cookies are essential to provide You with services available through the Website and to enable You to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts."
+   },
+   {
+    "title": "Cookies Policy / Notice Acceptance Cookies",
+    "admin": "Us",
+    "purpose": "These Cookies identify if users have accepted the use of cookies on the Website."
+   },
+   {
+    "title": "Functionality Cookies",
+    "admin": "Us",
+    "purpose": "These Cookies allow us to remember choices You make when You use the Website, such as remembering your login details or language preference. The purpose of these Cookies is to provide You with a more personal experience."
+   }
+  ],
+  "type": "Type:",
+  "administered_by": "| Administered by:",
+  "use_of_your": "Use of Your",
+  "the_company_may_use_personal": "The Company may use Personal Data for the following purposes:",
+  "list_to_provide_and_maintain_our": [
+   {
+    "title": "To provide and maintain our Service,",
+    "content": "including to monitor the usage of our Service."
+   },
+   {
+    "title": "To manage Your Account:",
+    "content": "to manage Your registration as a user of the Service. The Personal Data You provide can give You access to different functionalities of the Service."
+   },
+   {
+    "title": "For the performance of a contract:",
+    "content": "the development, compliance and undertaking of the purchase contract for the products, items or services You have purchased."
+   },
+   {
+    "title": "To contact You:",
+    "content": "To contact You by email, telephone calls, SMS, or other equivalent forms of electronic communication regarding updates or informative communications."
+   },
+   {
+    "title": "To provide You with news,",
+    "content": "special offers and general information about other goods, services and events which we offer."
+   },
+   {
+    "title": "To manage Your requests:",
+    "content": "To attend and manage Your requests to Us."
+   },
+   {
+    "title": "For business transfers:",
+    "content": "We may use Your information to evaluate or conduct a merger, divestiture, restructuring, reorganization, or dissolution."
+   },
+   {
+    "title": "For other purposes:",
+    "content": "We may use Your information for other purposes, such as data analysis, identifying usage trends, and determining effectiveness of campaigns."
+   }
+  ],
+  "sharing_your_personal_information": "Sharing Your Personal Information",
+  "list_with_service_providers": [
+   {
+    "title": "With Service Providers:",
+    "content": "We may share your personal information with Service Providers to monitor and analyze the use of our Service."
+   },
+   {
+    "title": "For business transfers:",
+    "content": "We may share or transfer Your personal information in connection with any merger, sale of Company assets, or financing."
+   },
+   {
+    "title": "With Affiliates:",
+    "content": "We may share Your information with Our affiliates, in which case we will require those affiliates to honor this Privacy Policy."
+   },
+   {
+    "title": "With business partners:",
+    "content": "We may share Your information with Our business partners to offer You certain products, services or promotions."
+   },
+   {
+    "title": "With other users:",
+    "content": "when You share personal information or otherwise interact in the public areas with other users."
+   },
+   {
+    "title": "With Your consent:",
+    "content": "We may disclose Your personal information for any other purpose with Your consent."
+   }
+  ],
+  "retention_of_your": "Retention of Your",
+  "the_company_will_retain_your": "The Company will retain Your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use Your Personal Data to the extent necessary to comply with our legal obligations, resolve disputes, and enforce our legal agreements and policies.",
+  "the_company_will_also_retain": "The Company will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of Our Service.",
+  "transfer_of_your": "Transfer of Your",
+  "your_information_including_personal_data": "Your information, including Personal Data, is processed at the Company's operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of Your state, province, country or other governmental jurisdiction.",
+  "your_consent_to_this_privacy": "Your consent to this Privacy Policy followed by Your submission of such information represents Your agreement to that transfer.",
+  "the_company_will_take_all": "The Company will take all steps reasonably necessary to ensure that Your data is treated securely and in accordance with this Privacy Policy.",
+  "delete_your": "Delete Your",
+  "you_have_the_right_to": "You have the right to delete or request that We assist in deleting the Personal Data that We have collected about You.",
+  "our_service_may_give_you": "Our Service may give You the ability to delete certain information about You from within the Service.",
+  "you_may_update_amend_or": "You may update, amend, or delete Your information at any time by signing in to Your Account, if you have one, and visiting the account settings section.",
+  "disclosure_of_your": "Disclosure of Your",
+  "business_transactions": "Business Transactions",
+  "if_the_company_is_involved": "If the Company is involved in a merger, acquisition or asset sale, Your Personal Data may be transferred. We will provide notice before Your Personal Data is transferred.",
+  "law_enforcement": "Law Enforcement",
+  "under_certain_circumstances_the_company": "Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities.",
+  "other_legal_requirements": "Other Legal Requirements",
+  "list_comply_with_a_legal_obligation": [
+   {
+    "content": "Comply with a legal obligation"
+   },
+   {
+    "content": "Protect and defend the rights or property of the Company"
+   },
+   {
+    "content": "Prevent or investigate possible wrongdoing in connection with the Service"
+   },
+   {
+    "content": "Protect the personal safety of Users of the Service or the public"
+   },
+   {
+    "content": "Protect against legal liability"
+   }
+  ],
+  "security_of_your": "Security of Your",
+  "the_security_of_your_personal": "The security of Your Personal Data is important to Us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While We strive to use commercially acceptable means to protect Your Personal Data, We cannot guarantee its absolute security.",
+  "children_s": "Children's",
+  "our_service_does_not_address": "Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If You are a parent or guardian and You are aware that Your child has provided Us with Personal Data, please contact Us.",
+  "if_we_become_aware_that": "If We become aware that We have collected Personal Data from anyone under the age of 13 without verification of parental consent, We take steps to remove that information from Our servers.",
+  "if_we_need_to_rely": "If We need to rely on consent as a legal basis for processing Your information and Your country requires consent from a parent, We may require Your parent's consent before We collect and use that information.",
+  "changes_to_this": "Changes to this",
+  "we_may_update_our_privacy": "We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page.",
+  "we_will_let_you_know": "We will let You know via email and/or a prominent notice on Our Service, prior to the change becoming effective and update the \"Last updated\" date at the top of this Privacy Policy.",
+  "you_are_advised_to_review": "You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.",
+  "contact": "Contact",
+  "if_you_have_any_questions": "If you have any questions about this Privacy Policy, You can contact us:",
+  "list_by_email": [
+   {
+    "title": "By email:",
+    "content": "aestheticinstituteindia@gmail.com"
+   }
+  ],
+  "final_note": "Final Note",
+  "protecting_your_privacy_is_our": "Protecting your privacy is our priority. For any further clarifications, our support team is available to assist you.",
+  "and_cookies": "and Cookies",
+  "session_cookies": "Session Cookies",
+  "persistent_cookies": "Persistent Cookies",
+  "privacy_policy": "Privacy Policy"
+ },
+ "pages/RefundPolicy": {
+  "1": "1",
+  "2": "2",
+  "3": "3",
+  "4": "4",
+  "refund": "Refund &",
+  "at_aesthetic_institute_india_we": "At Aesthetic Institute India, we are committed to providing high quality aesthetic courses with limited seat availability. To ensure the best learning experience for all our students, we follow a strict",
+  "no_refund_policy": "No Refund Policy",
+  "course_enrollment": "Course Enrollment &",
+  "no_refunds": "No Refunds",
+  "all_course_fees_are": "All course fees are",
+  "non_refundable": "non-refundable",
+  "once_the_registration_is_confirmed": "once the registration is confirmed. As each course has limited seats, we do not offer refunds under any circumstances.",
+  "batch_transfer_option": "Batch Transfer Option",
+  "if_a_student_is_unable": "If a student is unable to attend their enrolled batch, they may request to transfer to a future batch of the same course, subject to availability.",
+  "course_cancellation_by_aesthetic_institu": "Course Cancellation by Aesthetic Institute India",
+  "we_reserve_the_right_to": "We reserve the right to cancel or postpone any course due to low enrollment, unforeseen circumstances, or any operational challenges.",
+  "list_items": [
+   {},
+   {
+    "content": "Refunds for online payments will be processed to the original payment account, while cash payments must be collected from our institute."
+   }
+  ],
+  "disciplinary_actions": "Disciplinary Actions",
+  "aesthetic_institute_india_reserves_the": "Aesthetic Institute India reserves the right to cancel the registration of any student without a refund if their conduct disrupts the learning environment or violates institute policies.",
+  "final": "Final",
+  "for_any_inquiries_regarding_batch": "For any inquiries regarding batch transfers or course rescheduling, please contact our support team.",
+  "policy_statement": "Policy Statement",
+  "these_policies_apply_to_all": "These policies apply to all Aesthetic Institute India courses unless stated otherwise in specific course materials. By enrolling, you agree to these terms.",
+  "cancellation_policy": "Cancellation Policy",
+  "refund_policy": "Refund Policy"
+ },
+ "pages/Team": {
+  "meet_our_professionals": "Meet Our Professionals",
+  "the_visionaries": "The Visionaries",
+  "behind_clinical_mastery": "Behind Clinical Mastery",
+  "world_class_clinicians_educators_and": "World-class clinicians, educators, and innovators shaping the future of aesthetic medicine.",
+  "src_bwssc_logo_png": "/uploads/bwssc-logo.png",
+  "b_wssc": "B&WSSC",
+  "affiliated_with": "Affiliated with"
+ },
+ "pages/TermsConditions": {
+  "1": "1.",
+  "5": "5.",
+  "7": "7.",
+  "terms": "Terms &",
+  "welcome_to_the_aesthetic_institute": "Welcome to the Aesthetic Institute of India (\"we,\" \"our,\" \"us\"). By accessing or using our website",
+  "href_beige_camel_741978_hostingersite_com": "https://beige-camel-741978.hostingersite.com/",
+  "https_beige_camel_741978_hostingersite": "https://beige-camel-741978.hostingersite.com/",
+  "website_you_agree_to_comply": "(“Website”), you agree to comply with and be bound by these Terms and Conditions (“Terms”). If you do not agree with these Terms, please do not use our Website.",
+  "2_intellectual": "2. Intellectual",
+  "all_content_on_this_website": "All content on this Website, including but not limited to text, graphics, logos, images, videos, and course materials, is the property of the Aesthetic Institute of India and is protected by applicable intellectual property laws. Unauthorized use of any content may violate copyright, trademark, and other laws.",
+  "3_use_of": "3. Use of",
+  "eligibility": "Eligibility:",
+  "users_must_be_at_least": "Users must be at least 18 years old to access or use our Website.",
+  "user_conduct": "User Conduct:",
+  "you_agree_not_to": "You agree not to:",
+  "list_use_the_website_for_any": [
+   {
+    "content": "Use the Website for any unlawful purpose."
+   },
+   {
+    "content": "Transmit any harmful code or content."
+   },
+   {
+    "content": "Attempt to gain unauthorized access to any part of the Website."
+   }
+  ],
+  "4_course_enrollment": "4. Course Enrollment",
+  "enrollment": "Enrollment:",
+  "enrollment_in_our_courses_or": "Enrollment in our courses or workshops is subject to availability and acceptance of your application.",
+  "payments": "Payments:",
+  "all_fees_must_be_paid": "All fees must be paid in full prior to the commencement of the course. We accept payments through upi, banktransfer, cards etc..",
+  "medical_disclaimer": "Medical Disclaimer:",
+  "the_content_provided_on_this": "The content provided on this Website is for informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health providers with any questions you may have regarding a medical condition.",
+  "no_guarantees": "No Guarantees:",
+  "we_do_not_guarantee_that": "We do not guarantee that the information on our Website is accurate, complete, or up-to-date. Your use of the Website is at your own risk.",
+  "6_limitation": "6. Limitation",
+  "to_the_fullest_extent_permitted": "To the fullest extent permitted by law, the Aesthetic Institute of India shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:",
+  "list_your_use_or_inability_to": [
+   {
+    "content": "Your use or inability to use the Website."
+   },
+   {
+    "content": "Any unauthorized access to or use of our servers and/or any personal information stored therein."
+   }
+  ],
+  "you_agree_to_indemnify_defend": "You agree to indemnify, defend, and hold harmless the Aesthetic Institute of India, its affiliates, officers, directors, employees, agents, and licensors from and against any and all claims, liabilities, damages, losses, or expenses, including reasonable attorneys' fees and costs, arising out of or in any way connected with your access to or use of the Website.",
+  "8_changes": "8. Changes",
+  "we_reserve_the_right_to": "We reserve the right to modify these Terms at any time. Any changes will be effective immediately upon posting on the Website. Your continued use of the Website after any such changes constitutes your acceptance of the new Terms.",
+  "9_governing": "9. Governing",
+  "these_terms_are_governed_by": "These Terms are governed by and construed in accordance with the laws of India. Any disputes arising out of or related to these Terms shall be subject to the exclusive jurisdiction of the courts located in New Delhi, India.",
+  "10_contact": "10. Contact",
+  "if_you_have_any_questions": "If you have any questions about these Terms, please contact us at:",
+  "address": "Address:",
+  "ae_192_shalimar_bagh_delhi": "AE 192, Shalimar Bagh, Delhi 110088",
+  "email": "Email:",
+  "href_hellosmilingfaces_gmail_com": "mailto:hellosmilingfaces@gmail.com",
+  "hellosmilingfaces_gmail_com": "hellosmilingfaces@gmail.com",
+  "final_note": "Final Note",
+  "by_using_our_services_you": "By using our services, you acknowledge that you have read and understood these Terms & Conditions. We are committed to providing you with the best experience and clinical mastery.",
+  "property_rights": "Property Rights",
+  "and_payments": "and Payments"
+ },
+ "pages/Testimonials": {
+  "verified_endorsements": "Verified Endorsements",
+  "clinical": "Clinical",
+  "excellence": "Excellence",
+  "testimonials_from_practitioners_who_have": "\"Testimonials from practitioners who have",
+  "transformed": "transformed",
+  "their_clinical_approach_through_our": "their clinical approach through our specialized curriculum.\"",
+  "all_reviews_are_collected_from": "All reviews are collected from registered medical practitioners",
+  "TESTIMONIAL_HIGHLIGHTS": [
+   {
+    "label": "Real Student Transformations"
+   },
+   {
+    "label": "Trusted by 5000+ Graduates"
+   },
+   {
+    "label": "Certified Career Success Stories"
+   }
+  ],
+  "testimonials": "Testimonials",
+  "student": "Student",
+  "hear_directly_from_our_graduates": "Hear directly from our graduates, real transformations, clinical growth, and career breakthroughs achieved through world-class aesthetic training."
+ },
+ "pages/VerifyCertificate": {
+  "list_date": [
+   {
+    "label": "Date"
+   }
+  ],
+  "list_course": [
+   {
+    "label": "Course"
+   }
+  ],
+  "certificate_verification": "Certificate Verification",
+  "verify_download": "Verify & Download",
+  "your_certificate": "Your Certificate",
+  "enter_the_exact_details_from": "Enter the exact details from your certificate to confirm its authenticity and download an official copy.",
+  "certificate_verified": "Certificate Verified",
+  "this_certificate_is_authentic_and": "This certificate is authentic and on record with Aesthetic Institute of India.",
+  "verified_but_no_downloadable_file": "Verified, but no downloadable file is on record. Please contact us for a reissue.",
+  "verify_another_certificate": "Verify Another Certificate",
+  "enter_certificate_details": "Enter Certificate Details",
+  "both_fields_must_match_your": "Both fields must match your certificate exactly.",
+  "leave_this_field_empty": "Leave this field empty",
+  "certificate_number": "Certificate Number",
+  "e_g_aii_2024_001": "e.g. AII-2024-001",
+  "full_name_as_on_certificate": "Full Name (as on certificate)",
+  "e_g_dr_jane_smith": "e.g. Dr. Jane Smith",
+  "too_many_attempts_please_wait": "Too many attempts. Please wait",
+  "s_before_trying_again": "s before trying again.",
+  "for_your_security_the_certificate": "For your security, the certificate number and name must both match exactly before any file becomes available for download.",
+  "certificate_no": "Certificate No.",
+  "preparing_download": "Preparing Download…",
+  "download_certificate": "Download Certificate",
+  "verify_certificate": "Verify Certificate"
+ },
+ "about/AboutHero": {
+  "background_image": "/uploads/stock/photo-1512290923902-8a9f81dc236c-1600.jpg",
+  "our_legacy": "Our Legacy",
+  "crafting_the": "Crafting the",
+  "future": "Future",
+  "of_aesthetic_medicine": "of Aesthetic Medicine",
+  "the_aesthetic_institute_of_india": "The Aesthetic Institute of India is not just a training center; it is an academic movement dedicated to bridging the gap between clinical excellence and creative artistry.",
+  "recognition": "Recognition",
+  "university_of_messina": "University of Messina",
+  "approach": "Approach",
+  "clinical_focus": "Clinical Focus"
+ },
+ "about/Affiliations": {
+  "e": [
+   {
+    "img": "/uploads/bwssc-logo.png",
+    "alt": "B&WSSC",
+    "scale": 1,
+    "title": "Beauty & Wellness Sector Skill Council",
+    "desc": "Our association with the Beauty & Wellness Sector Skill Council ensures that select programs are aligned with industry-recognized competency standards under the Government of India framework, enhancing employability and professional credibility."
+   },
+   {
+    "img": "/uploads/university-of-messina.PNG",
+    "alt": "University of Messina",
+    "scale": 1.35,
+    "title": "University of Messina",
+    "desc": "Our academic collaboration with the University of Messina reflects our commitment to global standards in aesthetic education, bringing international exposure and evidence-based practices to our learners."
+   },
+   {
+    "img": "/uploads/dj-dental-logo.png",
+    "alt": "DJ Dental College",
+    "scale": 1.35,
+    "title": "DJ Dental College",
+    "desc": "Our association with DJ Dental College strengthens our clinical foundation, enabling the integration of advanced dental sciences with facial aesthetic training."
+   },
+   {
+    "img": "/uploads/fist-logo.png",
+    "alt": "FIST",
+    "scale": 1.35,
+    "title": "Federation of International Skill Training",
+    "desc": "As part of the Federation of International Skill Training, we emphasize skill-based excellence, innovation, and pathways for global certification, empowering our learners to build careers beyond geographical boundaries."
+   },
+   {
+    "img": "/uploads/iso-logo.png",
+    "alt": "ISO",
+    "scale": 1.15,
+    "title": "ISO Certification",
+    "desc": "Additionally, our ISO certification underscores our commitment to structured quality management systems, ensuring consistency in education, training, and clinical delivery."
+   }
+  ],
+  "affiliations_accreditations": "Affiliations & Accreditations",
+  "bridging_clinical_excellence_with": "Bridging Clinical Excellence with",
+  "global_aesthetic_education_standards": "Global Aesthetic Education Standards",
+  "the_aesthetic_institute_of_india": "\"The Aesthetic Institute of India stands as a benchmark of excellence, strengthened by strategic affiliations with reputed national and international organizations.\"",
+  "together_these_affiliations_validate_the": "Together, these affiliations validate the credibility of the Aesthetic Institute of India while providing our learners with a distinct advantage through structured learning, global exposure, and industry-relevant expertise."
+ },
+ "about/Benchmarks": {
+  "excellence": "Excellence",
+  "industry_benchmarks": "Industry Benchmarks",
+  "a_leading_name_in": "A Leading Name in",
+  "clinical_cosmetology": "Clinical Cosmetology",
+  "the_aesthetic_institute_of_india": "The Aesthetic Institute of India has established itself as a leading name in clinical cosmetology and aesthetic medicine through its commitment to excellence, innovation, and skill-based education. Backed by prestigious affiliations with national and international bodies, the institute has successfully trained numerous professionals who are now thriving in the aesthetic industry. With a strong focus on evidence-based practice, advanced clinical exposure, and globally aligned standards, the institute continues to set benchmarks in quality education, professional certification, and aesthetic expertise.",
+  "20_cities_globally": "20+ Cities Globally",
+  "empowering_professionals": "Empowering Professionals",
+  "aesthetic_institute_of_india_is": "Aesthetic Institute of India is dedicated to empowering medical professionals with the knowledge, skills, and confidence to excel in clinical cosmetology. With a presence in over 20 cities across India and globally, we make world-class education accessible to aspiring professionals, offering a blend of comprehensive academic instruction and hands-on training.",
+  "live_patient_training": "Live Patient Training",
+  "led_by_industry_leaders": "Led by Industry Leaders",
+  "our_courses_are_led_by": "Our courses are led by industry leaders who bring real-world expertise to the classroom, covering every aspect of clinical cosmetology from foundational theory to advanced techniques. Through extensive hands-on training on live patients, you'll be fully equipped to succeed in the ever-evolving field of aesthetic medicine."
+ },
+ "about/CorePurpose": {
+  "our_core_purpose": "Our Core Purpose",
+  "advancing": "Advancing",
+  "clinical_excellence": "Clinical Excellence",
+  "through_beauty_science": "Through Beauty Science",
+  "a_luxury_learning_environment_built": "A luxury learning environment built to shape confident aesthetic professionals with precision, ethics, and real-world expertise.",
+  "our_vision": "Our Vision",
+  "our_vision_is_to_become": "Our vision is to become India’s top institute for facial aesthetics, leading in training, innovation, and ethical practices. We strive to set new benchmarks in aesthetic education, ensuring excellence in every aspect. Through advanced techniques and expert guidance, we aim to empower professionals with the best skills. Our commitment to ethical and innovative practices ensures safe and effective treatments. We envision a future where our institute shapes the standards of facial aesthetics across the country.",
+  "our_mission": "Our Mission",
+  "our_mission_is_to_provide": "Our mission is to provide high-quality, hands-on training in aesthetic medicine, ensuring professionals gain both theoretical knowledge and practical expertise. We aim to equip medical professionals with the skills needed to excel in facial aesthetics, helping them master advanced techniques with confidence. Committed to safety and ethics, we promote evidence-based aesthetic practices in India and beyond. By maintaining high standards in education and innovation, we strive to shape the future of aesthetic medicine with integrity and excellence."
+ },
+ "about/Gallery": {
+  "e": [
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 4.48.00 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 4.54.06 PM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 4.54.06 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 4.57.23 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.01.52 PM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.01.52 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.03.24 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.05.34 PM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.05.34 PM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.05.34 PM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.05.34 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.08.05 PM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.08.05 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.09.49 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.13.27 PM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.13.27 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.17.01 PM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-07 at 5.17.01 PM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.35 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.36 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.36 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.37 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.37 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.38 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.38 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.38 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.40 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.40 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.41 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.41 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.41 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.42 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.43 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.43 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.43 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.43 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.44 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.44 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.44 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.45 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.45 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.46 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.46 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.46 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.46 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.47 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.47 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.47 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.48 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.48 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.48 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.48 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.49 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.51 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.51 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.51 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.51 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.52 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.53 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.53 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.54 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.55 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.56 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.56 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.56 AM (3).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.56 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.57 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.57 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.57 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.58 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.58 AM (2).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.58 AM.jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.59 AM (1).jpeg",
+   "/uploads/gallery/WhatsApp Image 2026-04-11 at 11.31.59 AM.jpeg"
+  ],
+  "visual_journey": "Visual Journey",
+  "our_training": "Our Training",
+  "gallery": "Gallery",
+  "experience_the_dedication_precision_and": "\"Experience the dedication, precision, and artistry that defines our hands-on aesthetic education.\""
+ },
+ "about/Journey": {
+  "e": [
+   {
+    "year": "2010",
+    "title": "The Vision Begins",
+    "desc": "Founded by Dr. Mridu Miglani with a mission to standardize aesthetic education in India.",
+    "position": "left"
+   },
+   {
+    "year": "2015",
+    "title": "University of Messina, Italy Affiliation",
+    "desc": "Achieved international recognition, becoming a premier partner for University of Messina, Italy.",
+    "position": "right"
+   },
+   {
+    "year": "2018",
+    "title": "20+ Learning Hubs",
+    "desc": "Expanded presence to over 20 major cities, providing hands-on training to thousands.",
+    "position": "left"
+   },
+   {
+    "year": "2023",
+    "title": "Excellence Award",
+    "desc": "Voted India's Leading Institute for Aesthetic Medicine & Clinical Cosmetology.",
+    "position": "right"
+   },
+   {
+    "year": "2025",
+    "title": "Skill India Affiliation",
+    "desc": "Officially affiliated with Skill India, reinforcing our government-recognized vocational training excellence.",
+    "position": "left"
+   }
+  ],
+  "our_journey": "Our Journey",
+  "institutional": "Institutional",
+  "milestones": "Milestones",
+  "celebrating_15_years_of_excellence": "Celebrating 15 Years of Excellence",
+  "university_of_messina": "University of Messina"
+ },
+ "about/Outreach": {
+  "ethos_outreach": "Ethos & Outreach",
+  "beyond": "Beyond",
+  "training": "Training:",
+  "community_impact": "Community & Impact",
+  "fostering_professional_growth_and_democr": "\"Fostering professional growth and democratizing access to expert aesthetic care.\"",
+  "cosmetology_doctors_association": "Cosmetology Doctors Association",
+  "elite_networking": "Elite Networking &",
+  "professional_support": "Professional Support",
+  "a_distinguished_government_recognized_in": "A distinguished, government-recognized independent organization. The CDA bridges qualified cosmetology doctors across India, fostering collaboration, professional growth, and innovation in the field.",
+  "lifetime_research_access": [
+   "Lifetime research Access",
+   "Alumni Mentorship Network",
+   "University of Messina, Italy Affiliate Status"
+  ],
+  "src_university_of_messina_png": "/uploads/university-of-messina.PNG",
+  "university_of_messina": "University of Messina",
+  "join_the_association": "Join the Association",
+  "corporate_social_responsibility": "Corporate Social Responsibility",
+  "accessible_care": "Accessible Care &",
+  "trainee_integration": "Trainee Integration",
+  "our_core_commitment_is_deeply": "Our core commitment is deeply embedded in community well-being. By integrating outreach clinics into our training, we provide free aesthetic treatments to underserved individuals while honing our students’ practical skills under expert guidance.",
+  "200_free_treatments_monthly": "200+ Free Treatments Monthly",
+  "skill_enhancement_on_live_patients": "Skill enhancement on live patients",
+  "support_our_outreach": "Support Our Outreach"
+ },
+ "blog/BlogAuthor": {
+  "clinical_expertise": "CLINICAL EXPERTISE",
+  "certified_practitioner": "Certified Practitioner",
+  "insight_derived_from_advanced_clinical": "Insight derived from advanced clinical training and the latest aesthetic breakthrough researches of 2026.",
+  "meet_the_team": "Meet the Team"
+ },
+ "blog/BlogCta": {
+  "start_your_professional_journey_today": "Start Your Professional Journey Today",
+  "master_the_technologies_discussed_in": "Master the technologies discussed in this journal with our hand-on clinical courses.",
+  "explore_courses": "EXPLORE COURSES"
+ },
+ "blog/BlogFaqs": {
+  "clinical": "Clinical",
+  "faqs": "FAQs"
+ },
+ "blog/BlogSidebar": {
+  "authored_by": "Authored By",
+  "total_views": "Total Views",
+  "aii_clinical_team": "AII Clinical Team"
+ },
+ "contact/ChatBanner": {
+  "explore_more": "Explore More",
+  "prefer_an": "Prefer an",
+  "instant_chat": "Instant Chat?",
+  "skip_the_form_connect_with": "Skip the form — connect with our academic advisors directly on WhatsApp for quick answers on courses, fees, and enrollment.",
+  "chat_on_whatsapp": "Chat on WhatsApp"
+ },
+ "contact/ContactDetails": {
+  "e": [
+   {
+    "label": "Trusted By 5000+ Graduates"
+   },
+   {
+    "label": "Dedicated Admissions Counsellors"
+   },
+   {
+    "label": "15+ Years Of Clinical Excellence"
+   }
+  ],
+  "background_image": "/uploads/home1/IMG_2023-min-scaled.jpg",
+  "contact": "Contact",
+  "connect_with": "Connect With",
+  "confidence": "Confidence",
+  "speak_with_our_academic_team": "Speak with our academic team for admissions guidance, fee support, and program recommendations in a polished premium experience.",
+  "explore_more": "EXPLORE MORE",
+  "href_919625243100": "tel:+919625243100",
+  "talk_to_advisor": "TALK TO ADVISOR",
+  "here_to_help": "Here To Help",
+  "our_admissions_team_typically_responds": "Our admissions team typically responds within one business day with course details, fee structures, and enrollment guidance."
+ },
+ "contact/InquiryForm": {
+  "connect_with_us": "Connect With Us",
+  "begin_your": "Begin Your",
+  "mastership": "Mastership",
+  "have_questions_about_our_curriculum": "Have questions about our curriculum or enrollment? Our academic advisors are here to guide your professional transition.",
+  "list_call_us": [
+   {
+    "label": "Call Us",
+    "val": "+91-9953-931-000"
+   },
+   {
+    "label": "Email Support",
+    "val": "aestheticinstituteindia@gmail.com"
+   },
+   {
+    "label": "Headquarters",
+    "val": "AE-192, Shalimar Bagh Delhi-110088"
+   }
+  ],
+  "list_https_www_instagram_com_aestheticinstitu": [
+   {
+    "href": "https://www.instagram.com/aestheticinstitute_mridu/?hl=en"
+   },
+   {
+    "href": "https://www.facebook.com/aestheticinstituteofindia"
+   },
+   {
+    "href": "https://www.youtube.com/@dr.mridumiglani7593"
+   }
+  ],
+  "full_name": "Full Name",
+  "email_address": "Email Address",
+  "phone_number": "Phone Number",
+  "select_course_interest": "Select Course Interest",
+  "your_inquiry_details": "Your Inquiry Details",
+  "thank_you_your_message_has": "Thank you! Your message has been sent successfully.",
+  "aii": "AII",
+  "INQUIRY_HIGHLIGHTS": [
+   {
+    "label": "5000+ Certified Graduates"
+   },
+   {
+    "label": "Alumni Across 20+ Cities"
+   },
+   {
+    "label": "Thriving Professional Community"
+   }
+  ],
+  "send_message": "Send Message"
+ },
+ "contact/Reach": {
+  "e": [
+   {
+    "name": "Instagram",
+    "handle": "Aesthetic Institute_Mridu",
+    "url": "https://www.instagram.com/aestheticinstitute_mridu/?hl=en"
+   },
+   {
+    "name": "Facebook",
+    "handle": "Aesthetic Institute of India",
+    "url": "https://www.facebook.com/aestheticinstituteofindia"
+   },
+   {
+    "name": "YouTube",
+    "handle": "Dr Mridu Miglani",
+    "url": "https://www.youtube.com/@dr.mridumiglani7593"
+   },
+   {
+    "name": "Official Website",
+    "handle": "www.aestheticinstituteindia.com",
+    "url": "http://www.aestheticinstituteindia.com"
+   }
+  ],
+  "r": [
+   "Chandigarh",
+   "Jaipur",
+   "Agra",
+   "Bengaluru",
+   "Mumbai",
+   "Kerala"
+  ],
+  "connectivity": "Connectivity",
+  "global_local_reach": "Global & Local Reach",
+  "expanding_excellence_across": "Expanding Excellence Across",
+  "digital_clinical_platforms": "Digital & Clinical Platforms",
+  "the_aesthetic_institute_of_india": "The Aesthetic Institute of India has established a strong and evolving presence across both digital and physical platforms, ensuring accessibility, visibility, and continuous engagement with aspiring aesthetic professionals across India.",
+  "online_presence": "Online Presence",
+  "we_actively_connect_educate_and": "We actively connect, educate, and inspire our community through our digital platforms, sharing clinical insights, training highlights, student transformations, and the latest advancements in aesthetic medicine",
+  "our_digital_ecosystem_serves_as": "Our digital ecosystem serves as a dynamic space for learning, innovation, and staying updated with cutting-edge developments in aesthetic practice.",
+  "offline_presence": "Offline Presence",
+  "our_institute_is_headquartered_in": "Our institute is headquartered in Delhi, offering a robust clinical and academic environment for hands-on training and advanced aesthetic education.",
+  "head_office_location": "Head Office Location",
+  "ae_192_shalimar_bagh": "AE-192, Shalimar Bagh,",
+  "delhi_110088": "Delhi – 110088",
+  "in_addition_to_our_base": "In addition to our base center, we conduct offline training programs and workshops across multiple locations in India, expanding our reach and making high-quality aesthetic education accessible nationwide:",
+  "through_this_growing_presence_we": "Through this growing presence, we continue to build a strong network of skilled professionals, bringing world-class aesthetic education closer to learners across the country."
+ },
+ "course/CourseHero": {
+  "duration": "Duration",
+  "mode": "Mode",
+  "fee": "Fee",
+  "dates": "Dates",
+  "location": "Location",
+  "eligible": "Eligible",
+  "href_919625243100": "tel:+919625243100",
+  "enquire_now": "ENQUIRE NOW",
+  "back": "BACK",
+  "course_program": "Course Program"
+ },
+ "course/Eligibility": {
+  "who_can_apply": "Who Can Apply",
+  "eligible": "Eligible",
+  "candidates": "Candidates",
+  "this_program_is_tailored_for": "This program is tailored for medical professionals seeking to elevate their clinical expertise in aesthetics."
+ },
+ "course/QuickEnquiry": {
+  "quick_enquiry": "Quick Enquiry",
+  "enroll_in": "Enroll in",
+  "step_into_the_future_of": "Step into the future of aesthetics. Contact our team today for session schedules, eligibility assessment, and detailed fee structures.",
+  "href_919625243100": "tel:+919625243100",
+  "contact_us_now": "CONTACT US NOW"
+ },
+ "course/RelatedCourses": {
+  "discover_more": "Discover More",
+  "explore_other": "Explore Other",
+  "elite_programs": "Elite Programs",
+  "broaden_your_expertise_with_our": "\"Broaden your expertise with our specialized aesthetic training",
+  "modules": "modules",
+  "view_all_courses": "View All Courses"
+ },
+ "course/Syllabus": {
+  "course_syllabus": "Course Syllabus",
+  "curriculum": "Curriculum",
+  "modules": "Modules",
+  "a_comprehensive_journey_from_theoretical": "A comprehensive journey from theoretical foundations to mastery of advanced clinical aesthetic techniques.",
+  "module": "Module"
+ },
+ "shared/CourseCard": {
+  "know_more": "Know More",
+  "view_details": "View Details",
+  "featured_course": "Featured Course",
+  "upcoming_batch": "Upcoming Batch",
+  "admissions_open": "Admissions Open"
+ },
+ "shared/CredentialsSection": {
+  "0": "0",
+  "CREDENTIALS": [
+   {
+    "name": "University of Messina, Italy",
+    "desc": "Affiliated Institution"
+   },
+   {
+    "name": "Federation of International Skill Training",
+    "desc": "Approved Training"
+   },
+   {
+    "name": "SKILL INDIA",
+    "desc": "Certified Partner"
+   },
+   {
+    "name": "NSDC INDIA",
+    "desc": "National Council"
+   },
+   {
+    "name": "ISO 9001",
+    "desc": "Certified Systems"
+   }
+  ],
+  "international_recognition": "International Recognition",
+  "global_standards": "Global Standards",
+  "our_credentials": "Our Credentials",
+  "ensuring_clinical": "\"Ensuring clinical",
+  "excellence": "excellence",
+  "through_international_and_national_accre": "through international and national accreditations.\""
+ },
+ "enroll/EnrollModal": {
+  "dialog": "dialog",
+  "aii": "AII",
+  "aesthetic_institute_of_india": "Aesthetic Institute of India",
+  "begin_your": "Begin Your",
+  "aesthetic_journey": "Aesthetic Journey",
+  "fill_in_your_details_and": "Fill in your details and our team will reach out to you shortly.",
+  "thank_you": "Thank You,",
+  "your_enrollment_inquiry_has_been": "Your enrollment inquiry has been received. Our admissions team will contact you within",
+  "24_48_hours": "24–48 hours",
+  "close": "Close",
+  "full_name": "Full Name",
+  "dr_mr_ms_your_name": "Dr. / Mr. / Ms. Your Name",
+  "email_address": "Email Address",
+  "you_example_com": "you@example.com",
+  "phone_number": "Phone Number",
+  "qualification": "Qualification",
+  "select_your_qualification": "Select your qualification",
+  "city_location": "City / Location",
+  "select_your_city": "Select your city",
+  "address": "Address",
+  "your_full_address_clinic_residence": "Your full address (clinic / residence)",
+  "submitting": "Submitting…",
+  "submit_enrollment": "Submit Enrollment",
+  "by_submitting_you_agree_to": "By submitting, you agree to our",
+  "privacy_policy": "Privacy Policy",
+  "we_never_share_your_data": ". We never share your data.",
+  "enrollment_form": "Enrollment Form",
+  "close_enrollment_form": "Close enrollment form"
+ },
+ "faccon/Legacy": {
+  "faccon_legacy": "FACCON Legacy",
+  "event": "Event",
+  "highlights": "Highlights"
+ },
+ "faccon/Speakers": {
+  "international_faculty_lineup": "International Faculty Lineup",
+  "visionary": "Visionary",
+  "speakers": "speakers",
+  "faculty": "faculty"
+ },
+ "home/AboutSection": {
+  "25": "25+",
+  "27": "27",
+  "src_home_page_jpeg": "/uploads/home-page.jpeg",
+  "about_us": "About Us",
+  "our_experts": "Our Experts",
+  "years_of": "Years of",
+  "excellence": "Excellence",
+  "pioneers_in_advanced_aesthetic_treatment": "Pioneers in Advanced Aesthetic Treatments",
+  "the_aesthetic_institute_of_india": "The Aesthetic Institute of India is home to a passionate team of professionals dedicated to providing advanced aesthetic treatments and training. With a strong focus on personalized care, they specialize in a wide range of services, ensuring the highest standards of patient safety and satisfaction. The team emphasizes continuous learning and expertise in their respective fields, using cutting-edge technologies to deliver the best results. Our goal is to enhance both physical well-being and self-confidence through state-of-the-art solutions.",
+  "27_2": "27+",
+  "years_of_excellence": "Years of Excellence",
+  "10k": "10k+",
+  "transformations": "Transformations",
+  "specialists": "Specialists",
+  "advanced_technology": "Advanced Technology",
+  "utilizing_fda_approved_state_of": "Utilizing FDA approved state-of-the-art equipment for every procedure.",
+  "globally_certified": "Globally Certified",
+  "our_team_consists_of_internationally": "Our team consists of internationally trained and recognized experts.",
+  "read_more": "Read More"
+ },
+ "home/HeroSlider": {
+  "src_web_page_mp4": "/uploads/web-page.mp4",
+  "enroll_now": "ENROLL NOW",
+  "view_courses": "VIEW COURSES",
+  "training_style": "Training Style",
+  "live_clinical_exposure": "Live clinical exposure",
+  "learning_focus": "Learning Focus",
+  "advanced_aesthetic_practice": "Advanced aesthetic practice",
+  "career_support": "Career Support",
+  "certification_and_guidance": "Certification and guidance"
+ },
+ "home/JournalSection": {
+  "read_article": "Read Article",
+  "latest_insights": "Latest Insights",
+  "our": "OUR",
+  "clinical_journal": "Clinical Journal",
+  "explore_the_archive": "EXPLORE THE ARCHIVE",
+  "browse_all_articles": "Browse All Articles",
+  "industry_news": "INDUSTRY NEWS"
+ },
+ "home/MilestonesSection": {
+  "MILESTONES": [
+   {
+    "value": "27",
+    "label": "YEARS",
+    "desc": "Clinical Legacy"
+   },
+   {
+    "value": "5000",
+    "label": "ALUMNI",
+    "desc": "Successful Careers"
+   },
+   {
+    "value": "25",
+    "label": "AWARDS",
+    "desc": "Excellence Won"
+   },
+   {
+    "value": "20",
+    "label": "CITIES",
+    "desc": "Global Network"
+   }
+  ],
+  "our_milestones": "Our Milestones",
+  "milestones": "MILESTONES",
+  "our": "Our",
+  "journeys_in_numbers": "Journeys in Numbers",
+  "established_since_2010": "Established Since 2010",
+  "src_university_of_messina_png": "/uploads/university-of-messina.PNG",
+  "university_of_messina": "University of Messina",
+  "src_iso_logo_png": "/uploads/iso-logo.png",
+  "iso_9001": "ISO 9001",
+  "src_fist_logo_png": "/uploads/fist-logo.png",
+  "federation_of_international_skill_traini": "Federation of International Skill Training",
+  "src_skill_india_png": "/uploads/skill-india.png",
+  "skill_india": "Skill India",
+  "src_nsdc_png": "/uploads/NSDC.png",
+  "nsdc_india": "NSDC India"
+ },
+ "home/ProgramsSection": {
+  "educational_offerings": "Educational Offerings",
+  "elite_training": "Elite Training",
+  "modules": "Modules",
+  "transforming_practitioners_into": "\"Transforming practitioners into",
+  "masters": "masters",
+  "of_aesthetic_science": "of aesthetic science.\"",
+  "need_a_custom_roadmap": "Need a custom roadmap?",
+  "href_919625243100": "tel:+919625243100",
+  "consult_an_advisor": "Consult an Advisor"
+ },
+ "home/StrengthsSection": {
+  "0": "0",
+  "STRENGTHS": [
+   {
+    "title": "University of Messina, Italy Affiliated",
+    "desc": "Internationally accredited programs that give you a globally recognised qualification."
+   },
+   {
+    "title": "Live Patient Experience",
+    "desc": "Hands-on training with live patients, supervised by master practitioners."
+   },
+   {
+    "title": "B&WSSC Recognised",
+    "desc": "State-approved institution operating to the highest standards of healthcare education."
+   },
+   {
+    "title": "Pan-India Network",
+    "desc": "Premier training locations across 20+ cities — bringing excellence to every corner of India."
+   },
+   {
+    "title": "Expert Faculty",
+    "desc": "Learn from practising physicians, cosmetic surgeons, and aesthetic dentists with decades of experience."
+   },
+   {
+    "title": "Career Support",
+    "desc": "Post-certification guidance and placement support so your education translates to real success."
+   }
+  ],
+  "STRENGTH_STATS": [
+   {
+    "num": "20+",
+    "label": "Cities across India"
+   },
+   {
+    "num": "University of Messina, Italy",
+    "label": "Board Affiliated"
+   },
+   {
+    "num": "Skill-Based Programs",
+    "label": "Govt. Recognised"
+   }
+  ],
+  "strengths": "Strengths",
+  "our_unique_strengths": "Our Unique Strengths",
+  "why_we_are": "Why We Are",
+  "the_right_choice": "The Right Choice",
+  "decades_of_expertise_internationally_rec": "Decades of expertise, internationally recognized standards, and a relentless commitment to your success.",
+  "premium_advantage": "Premium Advantage",
+  "university_of_messina": "University of Messina"
+ },
+ "layout/Footer": {
+  "aii": "AII",
+  "clinical_est_2010": "Clinical Est. 2010",
+  "the": "The",
+  "aesthetic": "Aesthetic",
+  "standard": "Standard.",
+  "pioneering_clinical_precision_and_artist": "Pioneering clinical precision and artistic mastery. Our institute sets global benchmarks in aesthetic medicine.",
+  "list_https_www_facebook_com_aestheticinstitut": [
+   {
+    "url": "https://www.facebook.com/aestheticinstituteofindia"
+   },
+   {
+    "url": "https://www.instagram.com/aestheticinstitute_mridu/?hl=en"
+   },
+   {
+    "url": "https://www.youtube.com/@dr.mridumiglani7593"
+   }
+  ],
+  "discovery": "Discovery",
+  "home": [
+   "Home",
+   "About",
+   "Courses",
+   "Testimonials",
+   "Alumni",
+   "Blogs",
+   "Contact",
+   "Careers"
+  ],
+  "programs": "Programs",
+  "connect": "Connect",
+  "direct_lines": "Direct Lines",
+  "91_99539_31000": "+91 99539 31000",
+  "91_96252_43100": "+91 96252 43100",
+  "91_98115_09654": "+91 98115 09654",
+  "inquiries": "Inquiries",
+  "aestheticinstitute": "aestheticinstitute",
+  "india_gmail_com": "india@gmail.com",
+  "location": "Location",
+  "ae_192_shalimar_bagh": "AE-192, Shalimar Bagh",
+  "delhi_110088": "Delhi-110088",
+  "aesthetic_institute_of_india_dr": "Aesthetic Institute Of India / Dr Miglanis’ Dental and Cosmetic Centre / Smiling Faces",
+  "enroll_now": "ENROLL NOW",
+  "aesthetic_institute_of_india": "Aesthetic Institute of India.",
+  "all_rights_reserved": "All rights reserved.",
+  "href_tomtolemon_com": "https://tomtolemon.com",
+  "design_strategy": "Design & strategy:",
+  "tomto_lemon": "Tomto Lemon",
+  "verify_certificate": "Verify Certificate",
+  "privacy": "Privacy",
+  "terms": "Terms",
+  "refunds": "Refunds",
+  "courseLinks": [
+   {
+    "slug": "online-certificate-course-in-cosmetology",
+    "label": "Online Certificate Course in Cosmetology"
+   },
+   {
+    "slug": "certificate-course-in-cosmetology",
+    "label": "Certificate Course in Cosmetology"
+   },
+   {
+    "slug": "pg-diploma-in-facial-aesthetics",
+    "label": "PG Diploma in Facial Aesthetics"
+   },
+   {
+    "slug": "fellowship-in-facial-aesthetics",
+    "label": "Fellowship in Facial Aesthetics"
+   },
+   {
+    "slug": "master-course-in-blepharoplasty",
+    "label": "Master Course in Blepharoplasty"
+   },
+   {
+    "slug": "master-course-in-fat-grafting",
+    "label": "Master Course in Fat Grafting"
+   },
+   {
+    "slug": "master-course-in-hair-transplant",
+    "label": "Master Course in Hair Transplant"
+   },
+   {
+    "slug": "master-course-in-dimpleplasty",
+    "label": "Master Course in Dimpleplasty"
+   },
+   {
+    "slug": "skin-therapist-signature-series",
+    "label": "Skin Therapist Signature Series"
+   },
+   {
+    "slug": "mfa-course",
+    "label": "MFA Course"
+   },
+   {
+    "slug": "masters-in-semi-permanent-makeup-pmu",
+    "label": "Masters in Semi-Permanent Makeup (PMU)"
+   },
+   {
+    "slug": "masters-in-injectable-course",
+    "label": "Masters in Injectable Course"
+   },
+   {
+    "slug": "certificate-in-clinical-cosmetology",
+    "label": "Certificate in Clinical Cosmetology"
+   }
+  ],
+  "scroll_to_top": "Scroll to top"
+ },
+ "layout/Header": {
+  "NAV_LINKS": [
+   {
+    "label": "HOME",
+    "path": "/"
+   },
+   {
+    "label": "ABOUT",
+    "path": "/about"
+   },
+   {
+    "label": "COURSES",
+    "path": "/courses"
+   },
+   {
+    "label": "TESTIMONIALS",
+    "path": "/testimonials"
+   },
+   {
+    "label": "ALUMNI",
+    "path": "/alumni"
+   },
+   {
+    "label": "BLOGS",
+    "path": "/blogs"
+   },
+   {
+    "label": "TEAM",
+    "path": "/team"
+   },
+   {
+    "label": "CONTACT",
+    "path": "/contact"
+   },
+   {
+    "label": "CAREERS",
+    "path": "/careers"
+   }
+  ],
+  "aestheticinstituteindia_gmail_com": "aestheticinstituteindia@gmail.com",
+  "aestheticinstituteindia": "aestheticinstituteindia...",
+  "aestheticinstituteindia_2": "aestheticinstituteindia",
+  "91_9953_931_000": "+91-9953-931-000",
+  "faccon_2027": "FACCON 2027",
+  "to_smilingfaces_org_in": "https://smilingfaces.org.in/",
+  "smiling_faces": "Smiling Faces",
+  "src_logo_webp": "/uploads/home1/logo.webp",
+  "aesthetic_institute_of_india_logo": "Aesthetic Institute of India Logo",
+  "menu": "menu",
+  "menuitem": "menuitem",
+  "master_program": "Master Program",
+  "signature_academic_programs": "Signature Academic Programs",
+  "enroll_me": "ENROLL ME",
+  "signature_programs": "Signature Programs",
+  "course_programs": "Course programs",
+  "toggle_menu": "Toggle menu"
+ },
+ "legal/Legal": {
+  "legal_document": "Legal Document",
+  "last_updated": "Last updated:"
+ },
+ "mastership/Advantage": {
+  "0": "0",
+  "e": [
+   {
+    "title": "Clinical Excellence",
+    "desc": "Deep-dive into the pharmacology of toxins and the rheology of dermal fillers for predictable outcomes."
+   },
+   {
+    "title": "Live Patient Clinics",
+    "desc": "Supervised hands-on practice on live subjects to bridge the gap between theory and real-world results."
+   },
+   {
+    "title": "Academic Material",
+    "desc": "Access to high-definition video modules, digital atlas of facial anatomy, and global research papers."
+   },
+   {
+    "title": "Career Mentorship",
+    "desc": "Guidance on setting up your own aesthetic practice, including marketing and ethical patient management."
+   }
+  ],
+  "offerings": "Offerings",
+  "the_aii_advantage": "The AII Advantage",
+  "beyond_the": "Beyond the",
+  "classroom": "Classroom",
+  "we_provide_a_holistic_ecosystem": "We provide a holistic ecosystem designed to transform medical professionals into industry leaders. Our offerings are meticulously curated to ensure you leave with confidence, not just a certificate.",
+  "global_accreditation": "Global Accreditation &",
+  "safety_first_protocol": "Safety First Protocol"
+ },
+ "mastership/BatchDetails": {
+  "join_the_next_cohort": "Join the Next Cohort",
+  "upcoming": "Upcoming",
+  "batch_details": "Batch Details",
+  "next_batch_starts": "Next Batch Starts",
+  "coming_soon": "Coming Soon",
+  "availability": "Availability",
+  "limited_seats_available": "Limited Seats Available",
+  "enroll_early_to_secure_your": "\"Enroll early to secure your spot and begin your journey into advanced clinical aesthetics.\"",
+  "enroll_now": "Enroll Now",
+  "download_brochure": "Download Brochure",
+  "aii": "AII"
+ },
+ "mastership/content": {
+  "AUDIENCE": [
+   "MBBS / BDS Doctors",
+   "AYUSH Doctors",
+   "Beginners entering aesthetic practice"
+  ],
+  "WHATSAPP_NUMBER": "919953931000",
+  "HIGHLIGHTS": [
+   {
+    "label": "Trusted brand presentation"
+   },
+   {
+    "label": "Designed for visitor confidence"
+   },
+   {
+    "label": "Premium maroon visual system"
+   }
+  ]
+ },
+ "mastership/Curriculum": {
+  "e": [
+   "Structured case discussions after key modules",
+   "Clinical safety-first frameworks for consistent results",
+   "Practical approach to patient selection and treatment planning",
+   "Professional readiness guidance for your next step"
+  ],
+  "r": [
+   "Foundations in skin science and assessment",
+   "Advanced techniques with practical reinforcement",
+   "Protocol-based learning with safety checkpoints",
+   "Hands-on clinical reasoning for predictable outcomes",
+   "Confidence to communicate and recommend the right plan"
+  ],
+  "beyond_the_classroom": "Beyond the Classroom",
+  "beyond_the_classroom_and": "Beyond the Classroom and",
+  "curriculum_highlights": "Curriculum Highlights",
+  "faccon_aligned_learning_outcomes_that": "FACCON-aligned learning outcomes that make you confident in real consultations, safe technique selection, and clinical decision-making.",
+  "request_brochure": "Request Brochure",
+  "href_919625243100": "tel:+919625243100",
+  "talk_to_advisor": "Talk to Advisor"
+ },
+ "mastership/ExploreMore": {
+  "list_laser_light_therapy_treatment": [
+   {
+    "title": "Laser & Light Therapy Treatment",
+    "image": "/uploads/home1/Laser-Light-Therapy-Treatment.png"
+   },
+   {
+    "title": "Laser & Light Hair Removal",
+    "image": "/uploads/home1/Laser-Light-Hair-Removal.png"
+   },
+   {
+    "title": "Hair Transplant",
+    "image": "/uploads/home1/Hair-Transplant.png"
+   },
+   {
+    "title": "MASTER COURSE IN DIMPLEPLASTY",
+    "image": "/uploads/home1/cosmetic-surgery-img2-2025.jpg"
+   }
+  ],
+  "explore_more": "Explore More",
+  "related": "Related",
+  "programs": "Programs",
+  "discover_additional_pathways_to_elevate": "\"Discover additional pathways to elevate your aesthetic expertise.\""
+ },
+ "mastership/Faq": {
+  "i": [
+   {
+    "question": "What is the duration of the Mastership in Permanent Makeup program?",
+    "answer": "The program spans 5 days, featuring offline sessions, hands-on offline training with demos, and ongoing support."
+   },
+   {
+    "question": "What practical skills are taught during the offline training?",
+    "answer": "Participants practice on latex sheets and fruits, followed by hands-on sessions with patients for procedures like eyebrows, lip color, scalp art, and BB Glow treatments."
+   },
+   {
+    "question": "Is prior experience required to enroll in this course?",
+    "answer": "No, the course is designed for both beginners and seasoned professionals looking to enhance their skills in permanent makeup."
+   },
+   {
+    "question": "Are health and safety protocols included in the curriculum?",
+    "answer": "Yes, the program emphasizes health, safety, and sanitation protocols essential for permanent makeup procedures."
+   },
+   {
+    "question": "Is there a feedback session included in the program?",
+    "answer": "Yes, at the end of the offline training, a session is conducted to address doubts, provide feedback, and review the participants' progress."
+   },
+   {
+    "question": "How can I contact the institute for more information?",
+    "answer": "You can reach them via phone at +91 9811509654, +91 9625243100, or +91 9911752000, or email at hellosmilingfaces@gmail.com."
+   }
+  ],
+  "clarifications": "Clarifications",
+  "frequently": "Frequently",
+  "asked_questions": "Asked Questions",
+  "find_answers_to_common_queries": "Find answers to common queries about our Mastership program. If you need more specific details, our academic advisors are just a message away.",
+  "still_have_questions": "Still have questions?",
+  "chat_with_an_expert": "Chat with an expert"
+ },
+ "mastership/MastershipHero": {
+  "title": [
+   "Mastership in",
+   "Facial Aesthetics"
+  ],
+  "details": [
+   {
+    "label": "Duration",
+    "value": "3 Months"
+   },
+   {
+    "label": "Mode",
+    "value": "Online"
+   },
+   {
+    "label": "Fee",
+    "value": "₹20,000",
+    "extra": "+Taxes"
+   },
+   {
+    "label": "Cert.",
+    "value": "Level 7"
+   }
+  ],
+  "enroll_now": "Enroll Now",
+  "syllabus": "Syllabus",
+  "eligibility_criteria": "Eligibility Criteria",
+  "uk_board": "UK Board",
+  "accredited": "Accredited",
+  "100_hands_on": "100% Hands-on",
+  "flagship_program": "Flagship Program",
+  "an_elite_comprehensive_curriculum_design": "An elite, comprehensive curriculum designed for medical professionals. Master the art of non-surgical facial rejuvenation, from advanced injectables to structural facial mapping."
+ },
+ "mastership/Overview": {
+  "e": [
+   {
+    "label": "Course Duration",
+    "value": "7 Days",
+    "sub": "Intensive Practical"
+   },
+   {
+    "label": "Total Learning",
+    "value": "49 Hours",
+    "sub": "Theory + Hands-on"
+   },
+   {
+    "label": "Minimum Entry",
+    "value": "Medical Prof.",
+    "sub": "Doctors & Dentists"
+   },
+   {
+    "label": "Course Code",
+    "value": "023242",
+    "sub": "Registered Program"
+   }
+  ],
+  "academic_insight": "Academic Insight",
+  "program": "Program",
+  "overview": "Overview",
+  "the_master_in_facial_aesthetics": "The Master in Facial Aesthetics course is meticulously designed to provide in-depth knowledge and hands-on training. Blending theoretical precision with clinical application, this program is the definitive path for professionals looking to redefine their expertise.",
+  "limited_batch_sizes_for_personalized": "Limited Batch Sizes for Personalized Clinical Mentorship"
+ },
+ "mastership/QuoteForm": {
+  "professional_inquiry": "Professional Inquiry",
+  "plan_your": "Plan Your",
+  "mastership": "Mastership",
+  "journey_today": "Journey Today",
+  "looking_for_group_enrollments_or": "Looking for group enrollments or customized EMI plans? Request a detailed quote tailored to your professional needs.",
+  "request_a_quote": "Request a Quote",
+  "whatsapp_us": "WhatsApp Us",
+  "corporate_rates_available": "Corporate Rates Available",
+  "0_emi_options": "0% EMI Options",
+  "global_alumni_network": "Global Alumni Network"
+ },
+ "mastership/Syllabus": {
+  "r": [
+   {
+    "category": "Phase 01: Foundations & Botox",
+    "topics": [
+     "Facial Anatomy & Skin Layers for Injectables",
+     "Botox for Crow’s Feet, Forehead, Bunny Lines & Frown Lines",
+     "Botox: Facial Debulking, Nefertiti Lift, Open Pores & Hyperhidrosis",
+     "Hands-On Botox Training"
+    ]
+   },
+   {
+    "category": "Phase 02: Regenerative & Removal",
+    "topics": [
+     "PRP: Platelet Biology & Growth Factors",
+     "PRP Processing, Activation & Devices",
+     "PRP for Skin, Hair & Dentistry",
+     "Moles & Skin Tags Removal Training"
+    ]
+   },
+   {
+    "category": "Phase 03: Threads & Lifting",
+    "topics": [
+     "Threads: Types, Indications & Contraindications",
+     "Mono & Cog Threads: Mechanism & Procedure",
+     "Hands-On Threads Training",
+     "Hands-On PRP for Face & Hair"
+    ]
+   },
+   {
+    "category": "Phase 04: Dermal Fillers & Finishing",
+    "topics": [
+     "Dermal Fillers: Safe Injection Techniques",
+     "Fillers for Forehead, Cheeks & Nasolabial Folds",
+     "Hands-On Fillers & Peels Training"
+    ]
+   }
+  ],
+  "comprehensive_syllabus": "Comprehensive Syllabus",
+  "curriculum": "Curriculum",
+  "highlights": "Highlights",
+  "a_meticulously_structured_8_day": "\"A meticulously structured 8-day journey covering advanced topics in aesthetic medicine.\"",
+  "enroll_now": "Enroll Now",
+  "limited_slots_available_for_practical": "Limited slots available for practical sessions"
+ },
+ "shared/PageHero": {
+  "explore_more": "Explore More",
+  "href_919625243100": "tel:+919625243100",
+  "talk_to_advisor": "Talk To Advisor",
+  "trust_excellence": "Trust & Excellence",
+  "redefining_aesthetic_education_with_a": "Redefining aesthetic education with a clinical-first approach and premium mentorship.",
+  "aesthetic_institute_of_india": "Aesthetic Institute of India",
+  "global_standards_in": "Global Standards in",
+  "professional_training": "Professional Training"
+ },
+ "programme/Audience": {
+  "who_can_enrol": "Who can enrol",
+  "built_for_the": "Built for the",
+  "these_are_clinical_programmes_involving": "These are clinical programmes involving injectables, energy-based devices and live patients. Admission is therefore restricted to qualified medical professionals.",
+  "carry_your_degree_certificate_and": "Carry your degree certificate and registration number for verification at check-in. Final-year students may apply with a letter from their institution."
+ },
+ "programme/ContactBlock": {
+  "CONTACT_ITEMS": [
+   {
+    "label": "Call us"
+   },
+   {
+    "label": "Email"
+   },
+   {
+    "label": "Campus",
+    "href": null
+   }
+  ],
+  "talk_to_an_advisor": "Talk to an advisor",
+  "begin_your": "Begin your",
+  "request_details_for": "Request details for",
+  "name_phone_and_email_is": "Name, phone and email is all we need to get back to you.",
+  "send_enquiry": "Send Enquiry"
+ },
+ "programme/Curriculum": {
+  "what_you_actually_do": "What you actually do,",
+  "no_filler_theory_blocks_each": "No filler theory blocks. Each session pairs a focused didactic block with supervised live-model practice on the same techniques.",
+  "live_model_hands_on": "Live Model Hands-On"
+ },
+ "programme/EnquireBanner": {
+  "seats_fill_by_referral": "Seats fill by referral",
+  "long_before_the_batch_opens": "long before the batch opens",
+  "tell_us_this_batch_fits": "Tell us this batch fits your practice and we will hold a seat while your paperwork and EMI approval come through.",
+  "enquire_now": "Enquire Now",
+  "call": "Call"
+ },
+ "programme/Highlights": {
+  "programme_at_a_glance": "Programme at a glance",
+  "what_this_batch": "What this batch"
+ },
+ "programme/LeadForm": {
+  "PROGRAMME_KEYWORDS": {
+   "injectables": [
+    "injectable",
+    "facial aesthetic"
+   ],
+   "cosmetology": [
+    "clinical cosmetology",
+    "cosmetology"
+   ],
+   "pmu": [
+    "permanent makeup",
+    "makeup",
+    "pmu"
+   ]
+  },
+  "G": [
+   {
+    "name": "name",
+    "label": "Full Name",
+    "autoComplete": "name",
+    "placeholder": "Dr. Ananya Sharma",
+    "maxLength": 80
+   },
+   {
+    "name": "phone",
+    "label": "Phone Number",
+    "autoComplete": "tel",
+    "placeholder": "10-digit mobile number",
+    "inputMode": "numeric",
+    "maxLength": 10
+   },
+   {
+    "name": "email",
+    "label": "Email Address",
+    "autoComplete": "email",
+    "placeholder": "you@clinic.com",
+    "inputMode": "email",
+    "maxLength": 120
+   }
+  ],
+  "sending": "Sending…",
+  "status": "status",
+  "thank_you_our_academic_advisor": "Thank you. Our academic advisor will call you shortly.",
+  "open_to": "Open to",
+  "doctors_dentists_nurses_and_medical": "doctors, dentists, nurses and medical professionals",
+  "we_never_share_your_details": ". We never share your details.",
+  "sent_to_the_same_enquiry": "Sent to the same enquiry desk as",
+  "aestheticinstituteindia_com": "aestheticinstituteindia.com",
+  "aesthetic_institute_of_india_course": "Aesthetic Institute of India course enquiry"
+ },
+ "programme/OtherProgrammes": {
+  "also_running_in_delhi": "Also running in Delhi",
+  "other_programmes": "Other programmes",
+  "three_batches_run_back_to": "Three batches run back to back through Sep to Oct 2026. Many participants book two and stay the fortnight.",
+  "view": "View"
+ },
+ "programme/ProgrammeFooter": {
+  "SOCIAL_LINKS": [
+   {
+    "label": "Facebook"
+   },
+   {
+    "label": "Instagram"
+   },
+   {
+    "label": "YouTube"
+   }
+  ],
+  "FOOTER_LINKS": [
+   {
+    "label": "About the Institute",
+    "to": "/about"
+   },
+   {
+    "label": "All Courses",
+    "to": "/courses"
+   },
+   {
+    "label": "Testimonials",
+    "to": "/testimonials"
+   },
+   {
+    "label": "Contact",
+    "to": "/contact"
+   }
+  ],
+  "src_logo_webp": "/uploads/home1/logo.webp",
+  "aesthetic_institute_of_india_logo": "Aesthetic Institute of India logo",
+  "pioneering_clinical_precision_and_artist": "Pioneering clinical precision and artistic mastery. Training doctors, dentists and nurses in aesthetic medicine since 2010.",
+  "programmes": "Programmes",
+  "institute": "Institute",
+  "delhi_campus": "Delhi Campus",
+  "aesthetic_institute_of_india_all": "Aesthetic Institute of India. All rights reserved.",
+  "made_by": "Made by",
+  "href_tomtolemon_com": "https://tomtolemon.com",
+  "tl": "TL",
+  "privacy_policy": "Privacy Policy",
+  "terms_conditions": "Terms & Conditions",
+  "refund_policy": "Refund Policy"
+ },
+ "programme/ProgrammeHero": {
+  "2026": "· 2026",
+  "src_img_2153_min_2_scaled": "/uploads/home1/IMG_2153-min-2-scaled.webp",
+  "aesthetic_institute_of_india_clinical": "Aesthetic Institute of India clinical training suite in Delhi",
+  "list_batch_dates": [
+   {
+    "label": "Batch dates"
+   },
+   {
+    "label": "Duration"
+   },
+   {
+    "label": "Venue"
+   }
+  ],
+  "see_the_curriculum": "See the Curriculum",
+  "programme_overview": "Programme Overview",
+  "limited_seats": "Limited Seats",
+  "reserve_your_seat": "Reserve your seat",
+  "share_three_details_an_academic": "Share three details. An academic advisor calls you back the same working day with fees, EMI options and the batch plan.",
+  "batches_close_10_days_before": "Batches close 10 days before commencement",
+  "request_a_call_back": "Request a Call Back"
+ },
+ "programme/Reasons": {
+  "why_aesthetic_institute_of_india": "Why Aesthetic Institute of India",
+  "trained_by_clinicians_who": "Trained by clinicians who",
+  "since_2010_the_institute_has": "Since 2010 the institute has trained doctors, dentists and nurses across India in aesthetic medicine, with the same protocols we use in our own practice."
+ },
+ "programme/TopBar": {
+  "email_us": "Email us",
+  "faccon_2027": "FACCON 2027",
+  "href_smilingfaces_org_in": "https://smilingfaces.org.in/",
+  "smiling_faces": "Smiling Faces",
+  "src_logo_webp": "/uploads/home1/logo.webp",
+  "aesthetic_institute_of_india_logo": "Aesthetic Institute of India logo",
+  "enquire_now": "Enquire Now",
+  "back_to_main_site": "Back to main site",
+  "aesthetic_institute_of_india_home": "Aesthetic Institute of India home",
+  "close_menu": "Close menu",
+  "open_menu": "Open menu"
+ },
+ "shared/SpotlightReels": {
+  "view_on_instagram": "View on Instagram",
+  "button": "button",
+  "reel": "Reel",
+  "clinical_spotlights": "Clinical Spotlights",
+  "professional": "Professional",
+  "perspectives": "Perspectives",
+  "real_outcomes_and_insights_shared": "\"Real outcomes and insights shared by our community of",
+  "master": "master",
+  "practitioners": "practitioners.\"",
+  "view_more": "View More",
+  "youtube": "YouTube"
+ },
+ "shared/StudentVoices": {
+  "student_voices": "Student Voices",
+  "student": "STUDENT",
+  "reflections": "Reflections",
+  "hear_more_stories": "HEAR MORE STORIES",
+  "view_more": "View More"
+ },
+ "shared/WhyChooseUs": {
+  "r": [
+   {
+    "id": "01",
+    "title": "Extensive Hands-On Clinical Training",
+    "desc": "Unlike institutes offering limited demonstration-based exposure, we emphasize intensive training on real patients.",
+    "details": [
+     "Repeated practice for confidence",
+     "Real clinical scenarios",
+     "Mastery over observation"
+    ]
+   },
+   {
+    "id": "02",
+    "title": "Integrated & Comprehensive Curriculum",
+    "desc": "A holistic approach merging multiple aspects of aesthetic medicine into one structured program.",
+    "details": [
+     "Facial assessment methods",
+     "Injectables (Botox & Fillers)",
+     "Device-based treatments"
+    ]
+   },
+   {
+    "id": "03",
+    "title": "Personalized Mentorship & Small Batches",
+    "desc": "Quality learning through a low student-to-mentor ratio ensuring high learning outcomes.",
+    "details": [
+     "Individual attention",
+     "Direct supervision",
+     "Continuous feedback"
+    ]
+   },
+   {
+    "id": "04",
+    "title": "Consultation & Patient Conversion",
+    "desc": "Focusing on communication skills and business strategies often overlooked in conventional programs.",
+    "details": [
+     "Counselling techniques",
+     "Treatment planning",
+     "Improve conversion rates"
+    ]
+   },
+   {
+    "id": "05",
+    "title": "Real-World Practice Readiness",
+    "desc": "Preparing you to confidently step into a clinical setup or start your own successful practice.",
+    "details": [
+     "Clinic workflows",
+     "Pricing strategies",
+     "Complication management"
+    ]
+   },
+   {
+    "id": "06",
+    "title": "Confidence-Oriented Approach",
+    "desc": "Focusing on skill mastery rather than just certification to transform you into a practitioner.",
+    "details": [
+     "Independent performance",
+     "Supportive environment",
+     "Result-driven focus"
+    ]
+   },
+   {
+    "id": "07",
+    "title": "Confidence-Oriented Training Approach",
+    "desc": "The core philosophy of Aesthetic Institute of India is to build confidence through practice and mentorship.",
+    "details": [
+     "Independent performance under supervision",
+     "Supportive learning environment",
+     "Focusing on skill mastery"
+    ]
+   }
+  ],
+  "distinction": "Distinction",
+  "why_choose_us": "Why Choose Us",
+  "bridging_the_gap": "Bridging the Gap",
+  "theory_practice": "Theory & Practice",
+  "in_today_s_competitive_aesthetic": "\"In today’s competitive aesthetic industry, a practitioner’s success depends on their",
+  "confidence": "confidence",
+  "in_performing_procedures_understanding_f": "in performing procedures, understanding facial aesthetics, and effectively managing patients.\"",
+  "aesthetic_institute_of_india_is": "Aesthetic Institute of India is designed to ensure that students are not just certified, but truly practice-ready.",
+  "what_truly_matters_is_the": "What truly matters is the ability to",
+  "perform_confidently": "perform confidently",
+  "make_accurate_clinical_decisions_and": ", make accurate clinical decisions, and effectively manage patients.",
+  "enroll_me": "ENROLL ME",
+  "aii": "AII"
+ },
+ "data/courses": {
+  "QUALIFICATIONS": [
+   "MBBS",
+   "BDS",
+   "BAMS / BHMS",
+   "MD / MS",
+   "MDS",
+   "Diploma in Medicine",
+   "Nursing / Allied Health",
+   "Aesthetic Medicine Professional",
+   "Other"
+  ],
+  "CITIES": [
+   "Delhi / NCR",
+   "Mumbai",
+   "Bangalore",
+   "Chennai",
+   "Hyderabad",
+   "Kolkata",
+   "Pune",
+   "Ahmedabad",
+   "Jaipur",
+   "Lucknow",
+   "Chandigarh",
+   "Other"
+  ]
+ },
+ "data/programmes": {
+  "PROGRAMMES": [
+   {
+    "id": "injectables",
+    "slug": "/masters-in-injectable-course",
+    "title": "Masters in Injectable Course",
+    "shortTitle": "Masters in Injectables",
+    "heroHeadline": "Masters in Injectables",
+    "heroAccent": "botulinum toxin, threads & fillers",
+    "heroIntro": "Four days of supervised injecting in a working Delhi clinic, covering anatomy, botulinum toxin, thread lifts, dermal fillers and regenerative therapies, each module finishing on live models.",
+    "seoTitle": "Masters in Injectable Course Delhi 2026 | Botox, Threads & Fillers Training for Doctors",
+    "seoDescription": "Four-day hands-on injectables training in Delhi, 28 Sep to 01 Oct 2026. Botulinum toxin, thread lifts, dermal fillers, PRP, GFC and exosomes on live models. For doctors, dentists and nurses. EMI available.",
+    "city": "Delhi",
+    "dates": "28 Sep to 01 Oct 2026",
+    "duration": "4 Days",
+    "badge": "4 Days",
+    "image": "/uploads/home1/Mastership-in-Facial-Aesthetics.png",
+    "imageAlt": "Trainee performing a botulinum toxin injection on a live model during the Masters in Injectable course",
+    "chips": [
+     "Live Model Hands-On",
+     "EMI Available",
+     "4-Day Intensive"
+    ],
+    "highlights": [
+     "Botulinum toxin, threads and dermal fillers",
+     "PRP, GFC, exosomes and mesotherapy",
+     "Live model hands-on · EMI available"
+    ],
+    "glance": [
+     {
+      "label": "Format",
+      "value": "Didactic session each morning, supervised injecting each afternoon"
+     },
+     {
+      "label": "You will treat",
+      "value": "Forehead, glabella, cheeks, tear trough, jawline, lips and hands"
+     },
+     {
+      "label": "Take home",
+      "value": "Institute certification, dosing charts and a documented case portfolio"
+     }
+    ],
+    "goldPill": "EMI Available",
+    "layout": "days",
+    "modules": [
+     {
+      "label": "Day 01",
+      "title": "Botulinum Toxin",
+      "items": [
+       "Facial anatomy & skin layer analysis",
+       "Botox for basic indications",
+       "Advanced botox applications",
+       "Live demo & hands-on practice"
+      ]
+     },
+     {
+      "label": "Day 02",
+      "title": "Threads",
+      "items": [
+       "Mono & cog threads",
+       "Mechanism, indications & contraindications",
+       "Thread insertion",
+       "Live model hands-on"
+      ]
+     },
+     {
+      "label": "Day 03",
+      "title": "Derma Fillers",
+      "items": [
+       "Hyaluronic acid fillers",
+       "Forehead, cheek, nasolabial fold, tear trough",
+       "Jawline, lip & hand fillers",
+       "Skin rejuvenation",
+       "Hands-on practice"
+      ]
+     },
+     {
+      "label": "Day 04",
+      "title": "PRP, GFC, Exosomes & Mesotherapy",
+      "items": [
+       "Platelet biology & growth factor science",
+       "PRP processing",
+       "Skin / hair / dental applications",
+       "GFC, exosome & mesotherapy",
+       "Live face & scalp practice"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cosmetology",
+    "slug": "/clinical-cosmetology-course",
+    "title": "Certificate in Clinical Cosmetology: Aesthetic Skin Technician Course",
+    "shortTitle": "Clinical Cosmetology",
+    "heroHeadline": "Clinical Cosmetology",
+    "heroAccent": "peels, lasers & advanced medi-facials",
+    "heroIntro": "Four days on the devices your patients ask for by name: chemical peels, laser toning and hair reduction, HydraFacial, glass and exosome facials, HIFU, MNRF and cool sculpting.",
+    "seoTitle": "Certificate in Clinical Cosmetology Delhi 2026 | Laser, Peels & Medi-Facial Training",
+    "seoDescription": "Four-day Aesthetic Skin Technician course in Delhi, 7th to 10th dec 2026. Chemical peels, laser toning, tattoo removal, HydraFacial, HIFU, MNRF and cool sculpting on live models. Govt. of India certificate provided.",
+    "city": "Delhi",
+    "dates": "7th to 10th dec 2026",
+    "duration": "4 Days",
+    "badge": "Govt. Certificate",
+    "image": "/uploads/home1/Clinical-Cosmetology-1.jpg",
+    "imageAlt": "Medi-facial and laser treatment being performed during the Certificate in Clinical Cosmetology course",
+    "chips": [
+     "Live Model Hands-On",
+     "EMI Available",
+     "Govt. of India Certificate"
+    ],
+    "highlights": [
+     "Chemical peels, lasers and light therapies",
+     "Advanced medi-facials and body contouring",
+     "Govt. of India certificate provided"
+    ],
+    "glance": [
+     {
+      "label": "Format",
+      "value": "Device-led days: protocol, settings, then supervised treatment"
+     },
+     {
+      "label": "You will operate",
+      "value": "Q-switch and diode lasers, HydraFacial, HIFU, MNRF and cryolipolysis"
+     },
+     {
+      "label": "Take home",
+      "value": "Govt. of India certificate, peel protocols and device settings sheets"
+     }
+    ],
+    "goldPill": "Govt. of India Certificate",
+    "layout": "days",
+    "modules": [
+     {
+      "label": "Day 01",
+      "title": "Skin Science & Peels",
+      "items": [
+       "Skin types & diagnosing skin conditions",
+       "Chemical peels",
+       "Skin care formulations & protocols"
+      ]
+     },
+     {
+      "label": "Day 02",
+      "title": "Lasers & Light Therapies",
+      "items": [
+       "Laser toning",
+       "Tattoo removal",
+       "Mole & skin tag removal",
+       "Laser hair reduction"
+      ]
+     },
+     {
+      "label": "Day 03",
+      "title": "Advanced Medi-Facials",
+      "items": [
+       "HydraFacial",
+       "Carbon laser facial",
+       "Korean glass facial",
+       "Exosome facial",
+       "Snail facial",
+       "Fire & ice facial",
+       "Laser facial"
+      ]
+     },
+     {
+      "label": "Day 04",
+      "title": "Body Contouring & Non-Surgical Tech",
+      "items": [
+       "HIFU",
+       "MNRF",
+       "Cool sculpting"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pmu",
+    "slug": "/semi-permanent-makeup-course",
+    "title": "Masters in Semi-Permanent Makeup (PMU)",
+    "shortTitle": "Semi-Permanent Makeup",
+    "heroHeadline": "Semi-Permanent Makeup",
+    "heroAccent": "brows, lips & scalp micropigmentation",
+    "heroIntro": "Three days of pigment work: microblading, ombré and powder brows, lip neutralization and blush, scalp micropigmentation, BB glow, and correcting botched PMU from other studios.",
+    "seoTitle": "Masters in Semi-Permanent Makeup Delhi 2026 | Microblading & PMU Course",
+    "seoDescription": "Three-day PMU mastership in Delhi, 06 to 08 Oct 2026. Microblading, ombré and powder brows, lip blush, scalp micropigmentation, BB glow and PMU correction on live models. EMI available.",
+    "city": "Delhi",
+    "dates": "06 to 08 Oct 2026",
+    "duration": "3 Days",
+    "badge": "3 Days",
+    "image": "/uploads/home1/Permanent-Makeup.jpg",
+    "imageAlt": "Microblading and eyebrow mapping practice during the Masters in Semi-Permanent Makeup course",
+    "chips": [
+     "Live Model Hands-On",
+     "EMI Available",
+     "3-Day Intensive"
+    ],
+    "highlights": [
+     "Microblading, ombré, powder and combo brows",
+     "Lip blush, scalp micropigmentation and BB glow",
+     "Correction of botched PMU work"
+    ],
+    "glance": [
+     {
+      "label": "Format",
+      "value": "Latex and fruit practice first, live models once your strokes hold"
+     },
+     {
+      "label": "You will master",
+      "value": "Brow mapping, pigment selection, machine and needle handling"
+     },
+     {
+      "label": "Take home",
+      "value": "Certification, a shot portfolio and a pigment and aftercare kit list"
+     }
+    ],
+    "goldPill": "EMI Available",
+    "layout": "columns",
+    "modules": [
+     {
+      "label": "Techniques",
+      "title": "Pigment work & artistry",
+      "items": [
+       "Microblading, ombré, powder, combo",
+       "Eyebrow mapping & pigment selection",
+       "Lip neutralization & lip blush",
+       "Scalp micropigmentation",
+       "Stretch mark camouflage",
+       "BB glow",
+       "Correction of botched PMU work"
+      ]
+     },
+     {
+      "label": "Practice & Practice-Building",
+      "title": "From latex sheet to paying client",
+      "items": [
+       "Latex / fruit practice",
+       "Live model practice",
+       "Machine & needle handling",
+       "Colour theory & pigmentology",
+       "Sterilization & hygiene",
+       "Branding, marketing & ethics",
+       "Certification & portfolio development"
+      ]
+     }
+    ]
+   }
+  ],
+  "PROGRAMME_PERKS": [
+   {
+    "title": "Certification You Can Show",
+    "text": "Institute certification on every programme, plus a Govt. of India certificate on Clinical Cosmetology."
+   },
+   {
+    "title": "Live Models, Not Mannequins",
+    "text": "Every module ends in supervised practice on real patients in a working clinic."
+   },
+   {
+    "title": "EMI Options",
+    "text": "Split the programme fee across easy instalments with partner financing."
+   },
+   {
+    "title": "Delhi Campus",
+    "text": "Shalimar Bagh training suite equipped with clinical-grade devices and lasers."
+   }
+  ],
+  "PROGRAMME_REASONS": [
+   {
+    "numeral": "i",
+    "title": "Faculty of practising physicians",
+    "text": "Sessions are led by aesthetic physicians and dental surgeons running live practices, so protocols reflect current clinical reality, not slide decks."
+   },
+   {
+    "numeral": "ii",
+    "title": "Small, supervised cohorts",
+    "text": "Batch sizes are capped so every participant treats under direct supervision rather than watching from the back of the room."
+   },
+   {
+    "numeral": "iii",
+    "title": "Full device access",
+    "text": "HydraFacial, Q-switch and diode lasers, HIFU, MNRF and cool sculpting units, so you train on the equipment you will buy or lease."
+   },
+   {
+    "numeral": "iv",
+    "title": "Complication management",
+    "text": "Contraindications, adverse events and correction protocols are taught in full, which is the part most weekend courses skip."
+   },
+   {
+    "numeral": "v",
+    "title": "Certification that travels",
+    "text": "Institute certification, a documented case portfolio, and Govt. of India certification on the Clinical Cosmetology track."
+   },
+   {
+    "numeral": "vi",
+    "title": "Support after the batch",
+    "text": "Alumni group access, product and vendor guidance, and clinical doubt-solving with faculty once you start treating independently."
+   }
+  ],
+  "PROGRAMME_AUDIENCE": [
+   {
+    "title": "Doctors",
+    "text": "MBBS, MD, MS and AYUSH practitioners building an aesthetic arm to their practice."
+   },
+   {
+    "title": "Dentists",
+    "text": "BDS and MDS surgeons, whose perioral anatomy expertise transfers directly to injectables."
+   },
+   {
+    "title": "Nurses",
+    "text": "Registered nursing professionals working in dermatology, plastic surgery or med-spa settings."
+   },
+   {
+    "title": "Medical Professionals",
+    "text": "Physiotherapists, technologists and allied clinical staff with a relevant qualification."
+   }
+  ],
+  "CONTACT": {
+   "phone": "+91-9953-931-000",
+   "phoneHref": "tel:+919953931000",
+   "email": "aestheticinstituteindia@gmail.com",
+   "address": "AE-192, Shalimar Bagh, Delhi-110088",
+   "socials": {
+    "facebook": "https://www.facebook.com/aestheticinstituteofindia",
+    "instagram": "https://www.instagram.com/aestheticinstitute_mridu/?hl=en",
+    "youtube": "https://www.youtube.com/@dr.mridumiglani7593"
+   }
+  },
+  "PROGRAMME_SECTIONS": [
+   {
+    "label": "Overview",
+    "href": "#overview"
+   },
+   {
+    "label": "Curriculum",
+    "href": "#curriculum"
+   },
+   {
+    "label": "Why Us",
+    "href": "#why-us"
+   },
+   {
+    "label": "Eligibility",
+    "href": "#eligibility"
+   },
+   {
+    "label": "Contact",
+    "href": "#contact"
+   }
+  ]
+ },
+ "data/team": {
+  "PROFESSIONALS": [
+   {
+    "name": "DR. MRIDU MIGLANI",
+    "position": "Founder & Director – Aesthetic Institute of India",
+    "education": [
+     "MDS (Orthodontics & Dentofacial Orthopaedics)",
+     "NDDY | PGDCC",
+     "Master’s in Micropigmentation (Italy)",
+     "Advanced Smile Makeover Training (USA)"
+    ],
+    "description": [
+     "A leading authority in facial aesthetics and cosmetic medicine, Dr. Mridu Miglani is known for her ability to seamlessly blend science with artistry.",
+     "With a strong foundation in orthodontics and dentofacial aesthetics, combined with advanced international training, she specializes in facial harmonization, minimally invasive rejuvenation, and comprehensive smile designing.",
+     "Her work reflects precision, balance, and natural transformation — redefining confidence through aesthetics."
+    ],
+    "photo": "/uploads/teams/Dr. Mridu-miglani.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. RAJIV MIGLANI",
+    "education": [
+     "MDS (Prosthodontics) | Implantologist"
+    ],
+    "description": [
+     "Dr. Rajiv Miglani is a highly experienced prosthodontist specializing in dental implants, full-mouth rehabilitation, and advanced restorative dentistry.",
+     "Known for his precision-driven approach, he focuses on restoring both function and aesthetics, delivering long-term, stable, and patient-centric outcomes."
+    ],
+    "photo": "/uploads/teams/Dr.Rajiv.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. ABHINN MIGLANI",
+    "education": [
+     "BDS | MDS (Oral & Maxillofacial Surgery – Pursuing)"
+    ],
+    "description": [
+     "An emerging maxillofacial surgeon with a strong academic and research orientation, Dr. Abhinn Miglani brings innovation and evidence-based thinking into clinical practice.",
+     "A recipient of the prestigious ICMR scholarship, he has actively contributed to academic research and presentations."
+    ],
+    "photo": "/uploads/teams/Dr. Abhinn-Miglani.jpeg",
+    "photoPosition": "center top",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. MANJUSHA KHURANA",
+    "education": [
+     "MD (Ayurveda) | Specialist in Dravyaguna"
+    ],
+    "description": [
+     "With over three decades of experience, Dr. Manjusha Khurana is a renowned Ayurveda physician specializing in Dravyaguna, naturopathy, and Panchakarma therapies.",
+     "She brings a holistic and integrative dimension to aesthetic and wellness practice, bridging traditional wisdom with modern clinical applications."
+    ],
+    "photo": "/uploads/teams/Dr Manjusha.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. K.K. ARORA",
+    "education": [
+     "MS"
+    ],
+    "description": [
+     "A senior dermatologist and aesthetic physician, Dr. K.K. Arora brings decades of expertise in clinical dermatology and advanced cosmetic treatments.",
+     "He is widely respected for his work in skin rejuvenation, anti-aging therapies, and evidence-based dermatology, along with his role as a mentor to practitioners."
+    ],
+    "photo": "/uploads/teams/Dr-kk-Arora.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. ANTONIO MARCIANO",
+    "education": [
+     "MD (Aesthetic Surgery) | International Faculty"
+    ],
+    "description": [
+     "An internationally acclaimed aesthetic surgeon, Dr. Antonio Marciano is known for his expertise in advanced facial rejuvenation and minimally invasive cosmetic procedures.",
+     "With global teaching experience, he combines scientific precision with artistic finesse to deliver refined, natural-looking outcomes."
+    ],
+    "photo": "/uploads/teams/Dr.antoni.jpeg",
+    "photoPosition": "center 20%",
+    "photoZoom": 1.3
+   },
+   {
+    "name": "STEFANIA VANARA",
+    "education": [
+     "Diploma (Italy)",
+     "Master in Dermopigmentation | Tricopigmentation | Paramedical Tattoo",
+     "Hair Transplantation Certification"
+    ],
+    "description": [
+     "Stefania Vanara is a globally trained specialist in dermopigmentation and scalp micropigmentation.",
+     "She brings cutting-edge international techniques in aesthetic camouflage, hair simulation, and paramedical tattooing, enhancing both cosmetic and corrective outcomes."
+    ],
+    "photo": "/uploads/teams/Dr.Stefania Vanara.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. RAVI KANT",
+    "education": [
+     "MBBS | MS | MCh (Plastic Surgery)"
+    ],
+    "description": [
+     "A highly skilled plastic and cosmetic surgeon, Dr. Ravi Kant specializes in both aesthetic and reconstructive procedures.",
+     "His areas of expertise include liposuction, hair restoration, breast procedures, and facial cosmetic surgery, with a strong focus on safety and natural results."
+    ],
+    "photo": "/uploads/teams/Dr.Rvi-Kant.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. ISLAM KASSEM",
+    "position": "Adjunct Faculty – Fatima Jinnah Dental College",
+    "education": [
+     "BDS | MDS (Oral & Maxillofacial Surgery)",
+     "Consultant – Alexandria University Hospital"
+    ],
+    "description": [
+     "An internationally active maxillofacial surgeon, Dr. Islam Kassem is recognized for his contributions to facial surgery, injectables, and laser-based technologies.",
+     "A frequent international speaker, he brings global perspectives and advanced techniques to aesthetic education."
+    ],
+    "photo": "/uploads/teams/Dr Islam Kassem.jpeg",
+    "photoPosition": "center top",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. SUMEET SHINDE",
+    "education": [
+     "BDS | MDS (Oral & Maxillofacial Surgery)"
+    ],
+    "description": [
+     "With experience in over 7,500+ cases, Dr. Sumeet Shinde is a leading maxillofacial surgeon specializing in head & neck surgery and facial aesthetics.",
+     "His work reflects a multidisciplinary approach, combining surgical expertise with aesthetic precision."
+    ],
+    "photo": "/uploads/teams/Dr. Sumeet Shinde.jpeg",
+    "photoPosition": "center top",
+    "photoZoom": 1
+   },
+   {
+    "name": "DR. NIKITA DHAWAN",
+    "education": [
+     "MBBS | MS (ENT)"
+    ],
+    "description": [
+     "Dr. Nikita Dhawan is a skilled ENT surgeon with expertise in minimally invasive ear and nasal procedures.",
+     "Her areas of focus include endoscopic sinus surgery, paediatric ENT care, allergy management, and vertigo treatment, delivered with precision and patient comfort."
+    ],
+    "photo": "/uploads/teams/Dr. Nikita Dhawan.png",
+    "photoPosition": "center 20%",
+    "photoZoom": 1
+   }
+  ]
+ },
+ "programme/Perks": {
+  "why_professionals_train_with_us": "Why professionals train with us"
+ }
+}

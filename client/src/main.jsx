@@ -1,21 +1,21 @@
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router';
-import 'swiper/css';
-import 'swiper/css/navigation';
-import 'swiper/css/pagination';
-import 'swiper/css/effect-fade';
-import 'swiper/css/scrollbar';
-import App from './App.jsx';
-import { EnrollModalProvider } from '@/context/EnrollModal.jsx';
-import './index.css';
+import { setBoot } from '@/context/content.js';
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <BrowserRouter>
-      <EnrollModalProvider>
-        <App />
-      </EnrollModalProvider>
-    </BrowserRouter>
-  </StrictMode>,
-);
+const root = document.getElementById('root');
+
+// The admin panel and the website are one app, but each downloads only its own code and styles
+if (/^\/admin(\/|$)/.test(window.location.pathname)) {
+  import('./admin.jsx').then(({ renderAdmin }) => renderAdmin(root));
+} else {
+  fetch('/api/public/bootstrap')
+    .then((response) => (response.ok ? response.json() : Promise.reject(new Error(response.statusText))))
+    .then(async ({ data }) => {
+      setBoot(data);
+      // Imported only now: pages read their content as soon as they are loaded
+      const { renderSite } = await import('./site.jsx');
+      renderSite(root);
+    })
+    .catch((error) => {
+      console.error(error);
+      root.textContent = 'The website could not be loaded. Please try again in a moment.';
+    });
+}

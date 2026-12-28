@@ -1,4 +1,4 @@
-import { EnrollModal } from '@/components/enroll/EnrollModal.jsx';
+import { EnrollModal } from '@/components/public/enroll/EnrollModal.jsx';
 import { createContext, useContext, useState } from 'react';
 export const EnrollModalContext = createContext(null);
 export const EnrollModalProvider = ({ children }) => {

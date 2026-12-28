@@ -1,0 +1,6 @@
+@import 'tailwindcss' source(none);
+@source '../../pages/admin';
+@source '../../components/admin';
+@source '../../layouts';
+
+@import 'tw-animate-css';
