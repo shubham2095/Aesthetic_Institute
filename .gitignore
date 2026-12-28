@@ -1,0 +1,10 @@
+node_modules/
+dist/
+old/
+*.zip
+.env
+.env.*
+!.env.example
+*.log
+server/public/uploads/media/
+plan.md

@@ -1,0 +1,23 @@
+{
+  "name": "aesthetic-institute",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client",
+    "admin"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,site,admin -c blue,magenta,green \"npm run dev -w server\" \"npm run dev -w client\" \"npm run dev -w admin\"",
+    "build": "npm run build -w client && npm run build -w admin",
+    "start": "npm run start -w server",
+    "db:setup": "npm run db:setup -w server",
+    "admin:create": "npm run admin:create -w server"
+  },
+  "engines": {
+    "node": ">=22.22"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
