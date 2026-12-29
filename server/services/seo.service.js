@@ -129,6 +129,7 @@ const conferencePage = async ({ org }) => {
     description,
     image,
     canonical: '/faccon27',
+    ownTab: true,
     sections: pageText.conference(data),
     crumbs: [[name]],
     data: upcoming
@@ -138,6 +139,7 @@ const conferencePage = async ({ org }) => {
 };
 
 const programmePage = (programme, { org }) => ({
+  ownTab: true,
   title: programme.seoTitle || branded(programme.title, org.name),
   description: clip(programme.seoDescription || programme.heroIntro),
   image: programme.image,
@@ -167,8 +169,7 @@ const forPath = async (path) => {
   const { org } = context;
   const page = await lookUp(path, context);
   if (!page) {
-    const title = `Page not found | ${org.name}`;
-    return { status: 404, title, description: '', tags: [['meta', { name: 'robots', content: 'noindex' }]], data: [] };
+    return { status: 404, title: org.name, description: '', tags: [['meta', { name: 'robots', content: 'noindex' }]], data: [] };
   }
 
   const url = `${base()}${page.canonical ?? (path === '/' ? '/' : path)}`;
@@ -205,7 +206,9 @@ const forPath = async (path) => {
     sections: page.sections ?? (await pageText.other(path, context.programmes)),
     contact: [[org.street, org.city, org.postalCode].filter(Boolean).join(', '), org.phone, org.email].filter(Boolean),
   });
-  return { status: 200, title: page.title, description: page.description, tags, data, text };
+  // As on the old website, the browser tab shows the institute's name except on the programme and FACCON pages.
+  // Share previews (og:title) still use each page's own title
+  return { status: 200, title: page.ownTab ? page.title : org.name, description: page.description, tags, data, text };
 };
 
 /** Addresses for sitemap.xml */

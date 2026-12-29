@@ -60,7 +60,7 @@ npm run dev
 ## Search engines (SEO)
 
 - Set `CLIENT_URL` to the real domain on the live server. Canonical links, `sitemap.xml` and `robots.txt` use it.
-- Page titles and descriptions: Admin → Website Content → **Seo** → Pages. Business name, address, phone and share picture: **Seo** → Organisation.
+- Page titles and descriptions: Admin → Website Content → **Seo** → Pages. The browser tab shows only the institute's name, as on the old website (programme and FACCON pages keep their own); the page titles here are used for share previews. Business name, address, phone and share picture: **Seo** → Organisation.
 - Course and blog pages build their own title and description from the course or blog. Programme pages use Website Content → Data → Programmes.
 - The page tags are added by the server, so check them with `npm run build` and `npm start`, then view a page's source.
 - AI assistants (ChatGPT, Claude, Perplexity) read the page text the server puts in the HTML, and the site summary at `/llms.txt`.

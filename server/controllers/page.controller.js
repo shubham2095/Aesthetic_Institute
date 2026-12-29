@@ -28,7 +28,7 @@ const TEXT_STYLE = '<style>.page-text{position:absolute;width:1px;height:1px;ove
 const link = ([href, name]) => `<li><a href="${escape(href)}">${escape(name)}</a></li>`;
 
 const textHtml = async (page) => {
-  if (!page.text) return `<h1>${escape(page.title)}</h1><nav><ul>${LINKS.map(link).join('')}</ul></nav>`;
+  if (!page.text) return `<h1>Page not found</h1><nav><ul>${LINKS.map(link).join('')}</ul></nav>`;
   const { heading, sections, contact } = await page.text();
   const body = sections
     .filter((section) => section.lines?.length || section.links?.length)
