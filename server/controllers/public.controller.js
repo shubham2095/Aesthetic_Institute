@@ -4,21 +4,35 @@ const conference = require('../services/conference.service');
 const { hero, testimonials, alumni } = require('../services/content.service');
 const courses = require('../services/course.service');
 const leads = require('../services/lead.service');
+const mail = require('../services/mail.service');
 const seo = require('../services/seo.service');
 const settings = require('../services/setting.service');
+const { cached } = require('../utils/cache');
 const { ok, list, created } = require('../utils/respond');
 
 const activeSlides = () => hero.list({ where: { isActive: true } });
 
-// Everything the website needs before it can draw the first page
-const bootstrap = async (req, res) => {
+// Everything the website needs before it can draw the first page. Every visit asks for it, so it is kept in memory
+const boot = cached(async () => {
   const [content, courseList, slides] = await Promise.all([settings.all(), courses.list(), activeSlides()]);
-  ok(res, { content, courses: courseList, slides });
+  return { content, courses: courseList, slides };
+});
+const bootstrap = async (req, res) => ok(res, await boot.get());
+
+// The label of every form field, as it appears in the notification email
+const LABELS = {
+  fullName: 'Name', name: 'Name', email: 'Email', phone: 'Phone', courseInterest: 'Course', title: 'Title',
+  category: 'Category', qualification: 'Qualification', city: 'City', address: 'Address', message: 'Message',
 };
 
-const submit = (create) => async (req, res) => {
+const submit = (form, create) => async (req, res) => {
   const row = await create({ ...req.valid });
   created(res, { _id: row.id });
+  mail.notify({
+    subject: `${form}: ${req.valid.fullName || req.valid.name}`,
+    replyTo: req.valid.email,
+    fields: Object.fromEntries(Object.entries(req.valid).map(([key, value]) => [LABELS[key] || key, value])),
+  });
 };
 
 module.exports = {
@@ -39,7 +53,7 @@ module.exports = {
     ok(res, matches.length === 1 ? matches[0] : matches, { count: matches.length, message: 'Certificate found successfully' });
   },
 
-  submitInquiry: submit(leads.inquiries.create),
-  submitFacconInquiry: submit(leads.facconInquiries.create),
-  submitEnrollment: submit(leads.enrollments.create),
+  submitInquiry: submit('Website enquiry', leads.inquiries.create),
+  submitFacconInquiry: submit('FACCON registration', leads.facconInquiries.create),
+  submitEnrollment: submit('Enrolment request', leads.enrollments.create),
 };

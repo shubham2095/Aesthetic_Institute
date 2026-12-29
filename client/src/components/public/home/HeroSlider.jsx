@@ -7,6 +7,18 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { useEnrollModal } from '@/context/EnrollModal.jsx';
 import { siteText } from '@/context/content.js';
 
+// All slides show the same video. Only the visible one plays, and it carries on from where the last one was
+const playActive = (swiper) => {
+  const video = (slide) => slide?.querySelector('video');
+  const now = video(swiper.slides[swiper.activeIndex]);
+  const before = video(swiper.slides[swiper.previousIndex]);
+  if (!now) return;
+  if (before && before !== now) now.currentTime = before.currentTime;
+  now.play().catch(() => {});
+};
+const pauseHidden = (swiper) =>
+  swiper.slides.forEach((slide, index) => index !== swiper.activeIndex && slide.querySelector('video')?.pause());
+
 const Heading = ({ index, ...props }) => (index === 0 ? <h1 {...props} /> : <h2 {...props} />);
 
 /** True once the page has loaded, so the large video does not hold back the text and pictures. */
@@ -35,6 +47,8 @@ export const HeroSlider = () => {
     <section className="relative overflow-hidden w-full h-auto lg:h-[82vh] lg:min-h-150">
       <Swiper
         modules={[Navigation, Pagination, Autoplay, EffectFade]}
+        onSlideChange={playActive}
+        onSlideChangeTransitionEnd={pauseHidden}
         effect="fade"
         fadeEffect={{
           crossFade: true,
@@ -61,7 +75,7 @@ export const HeroSlider = () => {
             <div className="flex flex-col lg:block w-full h-full bg-transparent lg:bg-transparent">
               <div className="relative w-full h-[45vh] sm:h-[50vh] lg:h-full lg:absolute lg:inset-0 bg-cover bg-center shrink-0">
                 <video
-                  autoPlay
+                  autoPlay={index === 0}
                   loop
                   muted
                   playsInline

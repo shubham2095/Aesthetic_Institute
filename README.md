@@ -63,7 +63,18 @@ npm run dev
 - Page titles and descriptions: Admin → Website Content → **Seo** → Pages. Business name, address, phone and share picture: **Seo** → Organisation.
 - Course and blog pages build their own title and description from the course or blog. Programme pages use Website Content → Data → Programmes.
 - The page tags are added by the server, so check them with `npm run build` and `npm start`, then view a page's source.
+- AI assistants (ChatGPT, Claude, Perplexity) read the page text the server puts in the HTML, and the site summary at `/llms.txt`.
 - If you already had a database before these tags were added, run `npm run db:seed` once.
+
+## Email for the forms (SMTP)
+
+Contact, FACCON and enrolment forms are saved in the admin and also emailed to `MAIL_TO`. Fill `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER` and `SMTP_PASS` in `.env` (for Gmail use an App password), then:
+
+```powershell
+npm run mail:test
+```
+
+Restart the server after changing `.env`. At most 60 emails are sent per hour, so a flood of fake forms cannot fill the inbox.
 
 ## Back up
 

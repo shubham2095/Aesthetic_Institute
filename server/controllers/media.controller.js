@@ -20,7 +20,7 @@ const serve = async (req, res, next) => {
     'Accept-Ranges': 'bytes',
     ETag: etag,
     // Uploads get a new random name each time, so they never change under the same address
-    'Cache-Control': path.startsWith('media/') ? 'public, max-age=31536000, immutable' : 'public, max-age=86400',
+    'Cache-Control': path.startsWith('media/') ? 'public, max-age=31536000, immutable' : 'public, max-age=604800',
   });
   if (req.headers['if-none-match'] === etag) return res.status(304).end();
 

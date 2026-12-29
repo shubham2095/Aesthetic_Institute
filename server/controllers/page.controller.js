@@ -1,4 +1,4 @@
-// robots.txt, sitemap.xml and the HTML of the website and admin panel
+// robots.txt, sitemap.xml, llms.txt and the HTML of the website and admin panel
 const fs = require('fs/promises');
 const seo = require('../services/seo.service');
 
@@ -15,6 +15,34 @@ const sitemap = async (req, res) => {
     .map((e) => `  <url><loc>${escape(e.url)}</loc>${e.updated ? `<lastmod>${e.updated.toISOString().slice(0, 10)}</lastmod>` : ''}</url>`)
     .join('\n');
   res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+};
+
+const llms = async (req, res) => {
+  res.type('text/plain').send(await seo.llmsText());
+};
+
+// The page's words for crawlers that do not run JavaScript (most AI assistants). The website replaces them as soon
+// as it loads, so they are kept out of sight unless JavaScript is off.
+const TEXT_STYLE = '<style>.page-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}</style><noscript><style>.page-text{all:revert}</style></noscript>';
+
+const link = ([href, name]) => `<li><a href="${escape(href)}">${escape(name)}</a></li>`;
+
+const textHtml = async (page) => {
+  if (!page.text) return `<h1>${escape(page.title)}</h1><nav><ul>${LINKS.map(link).join('')}</ul></nav>`;
+  const { heading, sections, contact } = await page.text();
+  const body = sections
+    .filter((section) => section.lines?.length || section.links?.length)
+    .map((section) => [
+      section.title ? `<h2>${escape(section.title)}</h2>` : '',
+      ...(section.lines ?? []).map((line) => `<p>${escape(line)}</p>`),
+      section.links ? `<ul>${section.links.map(link).join('')}</ul>` : '',
+    ].join(''));
+  return [
+    `<h1>${escape(heading)}</h1><p>${escape(page.description)}</p>`,
+    ...body,
+    `<h2>Contact</h2>${contact.map((line) => `<p>${escape(line)}</p>`).join('')}`,
+    `<nav><ul>${LINKS.map(link).join('')}</ul></nav>`,
+  ].join('');
 };
 
 const headHtml = (page) =>
@@ -42,13 +70,12 @@ const renderPage = (indexFile) => async (req, res) => {
   if (Object.hasOwn(MOVED, req.path)) return res.redirect(301, MOVED[req.path]);
 
   const page = await seo.forPath(req.path);
-  // Plain links and a summary for visitors and crawlers that do not run JavaScript
-  const fallback = `<noscript><h1>${escape(page.title)}</h1><p>${escape(page.description)}</p><nav>${LINKS.map(([href, name]) => `<a href="${href}">${name}</a>`).join(' ')}</nav></noscript>`;
+  const text = await textHtml(page);
   res.status(page.status).send(
     template
-      .replace(/<title>.*?<\/title>/, () => headHtml(page))
-      .replace('<div id="root"></div>', () => `<div id="root"></div>\n    ${fallback}`),
+      .replace(/<title>.*?<\/title>/, () => `${headHtml(page)}\n    ${TEXT_STYLE}`)
+      .replace('<div id="root"></div>', () => `<div id="root"><div class="page-text">${text}</div></div>`),
   );
 };
 
-module.exports = { robots, sitemap, renderPage };
+module.exports = { robots, sitemap, llms, renderPage };

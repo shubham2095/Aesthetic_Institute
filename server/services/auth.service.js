@@ -6,9 +6,13 @@ const ApiError = require('../utils/ApiError');
 
 const publicUser = (user) => ({ _id: user.id, name: user.name, email: user.email });
 
+// Compared against when the email is unknown, so both cases take the same time and do not reveal which emails exist
+const NO_USER_HASH = bcrypt.hashSync('no such user', 12);
+
 const login = async (email, password) => {
   const user = await User.findOne({ where: { email } });
-  if (!user || !(await bcrypt.compare(password, user.passwordHash))) throw ApiError.unauthorized('Wrong email or password');
+  const matches = await bcrypt.compare(password, user?.passwordHash || NO_USER_HASH);
+  if (!user || !matches) throw ApiError.unauthorized('Wrong email or password');
   const token = jwt.sign({ sub: user.id }, env.jwt.secret, { expiresIn: env.jwt.expiresIn });
   return { token, user: publicUser(user) };
 };

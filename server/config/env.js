@@ -28,6 +28,14 @@ const env = {
     secret: process.env.JWT_SECRET || '',
     expiresIn: process.env.JWT_EXPIRES_IN || '12h',
   },
+  mail: {
+    host: process.env.SMTP_HOST || '',
+    port: Number(process.env.SMTP_PORT) || 465,
+    user: process.env.SMTP_USER || '',
+    pass: process.env.SMTP_PASS || '',
+    from: process.env.MAIL_FROM || '',
+    to: process.env.MAIL_TO || '',
+  },
   admin: {
     name: process.env.ADMIN_NAME || 'Admin',
     email: (process.env.ADMIN_EMAIL || '').trim().toLowerCase(),

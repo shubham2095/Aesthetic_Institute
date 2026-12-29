@@ -19,6 +19,6 @@ module.exports = {
       await storage.save(file.path, buffer, file.mime);
       replaced += 1;
     }
-    console.log(`[seeders] ${replaced} pictures replaced with smaller copies`);
+    console.log(`[seeders] ${replaced} files replaced with smaller copies`);
   },
 };

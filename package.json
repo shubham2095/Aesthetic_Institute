@@ -18,7 +18,8 @@
     "db:seed": "node server/utils/dbTasks.js seed",
     "db:setup": "node server/utils/dbTasks.js setup",
     "db:reset": "node server/utils/dbTasks.js reset",
-    "admin:create": "node server/utils/createAdmin.js"
+    "admin:create": "node server/utils/createAdmin.js",
+    "mail:test": "node server/utils/testMail.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
@@ -32,6 +33,7 @@
     "jsonwebtoken": "^9.0.3",
     "multer": "^2.5.0",
     "mysql2": "^3.27.0",
+    "nodemailer": "^11.4.1",
     "sequelize": "^6.37.8",
     "umzug": "^3.8.3",
     "zod": "^4.6.7"
@@ -39,5 +41,9 @@
   "devDependencies": {
     "concurrently": "^10.1.0",
     "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "semver": "^7.7.0",
+    "uuid": "^11.1.1"
   }
 }

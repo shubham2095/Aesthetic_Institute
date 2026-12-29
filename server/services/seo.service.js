@@ -2,6 +2,7 @@
 // The server writes them into the HTML, and the website asks for them again when the visitor moves between pages.
 const env = require('../config/env');
 const { Blog, Conference, Course, Setting } = require('../models');
+const pageText = require('./pageText.service');
 
 const base = () => env.clientUrl.replace(/\/+$/, '');
 const absolute = (url) => (/^https?:\/\//.test(url) ? url : `${base()}${encodeURI(url)}`);
@@ -78,6 +79,8 @@ const coursePage = async (slug, { org }) => {
     description,
     image,
     crumbs: [['Courses', '/courses'], [name]],
+    heading: name,
+    sections: pageText.course(course),
     data: [{ '@type': 'Course', name, description, url: `${base()}/courses/${slug}`, provider: provider(org), ...(image && { image: absolute(image) }) }],
   };
 };
@@ -92,6 +95,8 @@ const blogPage = async (slug, { org }) => {
     image: blog.image,
     type: 'article',
     crumbs: [['Blogs', '/blogs'], [blog.title]],
+    heading: blog.title,
+    sections: pageText.blog(blog),
     data: [
       {
         '@type': 'BlogPosting',
@@ -124,6 +129,7 @@ const conferencePage = async ({ org }) => {
     description,
     image,
     canonical: '/faccon27',
+    sections: pageText.conference(data),
     crumbs: [[name]],
     data: upcoming
       ? [{ '@type': 'Event', name, description, startDate: dates[0], endDate: dates.at(-1), location: { '@type': 'Place', name: event.location, address: event.location }, organizer: provider(org) }]
@@ -136,6 +142,8 @@ const programmePage = (programme, { org }) => ({
   description: clip(programme.seoDescription || programme.heroIntro),
   image: programme.image,
   crumbs: [['Courses', '/courses'], [programme.title]],
+  heading: programme.title,
+  sections: pageText.programme(programme),
   data: [{ '@type': 'Course', name: programme.title, description: clip(programme.seoDescription || programme.heroIntro), url: `${base()}${programme.slug}`, provider: provider(org) }],
 });
 
@@ -191,7 +199,13 @@ const forPath = async (path) => {
     })),
   };
   const data = [{ '@context': 'https://schema.org', '@graph': [organisation(org), ...(crumbs ? [crumbs] : []), ...(page.data ?? [])] }];
-  return { status: 200, title: page.title, description: page.description, tags, data };
+  // text is a function so that it is only built for the HTML page, and left out of the /api/public/seo answer
+  const text = async () => ({
+    heading: page.heading ?? page.title.split(' | ')[0],
+    sections: page.sections ?? (await pageText.other(path, context.programmes)),
+    contact: [[org.street, org.city, org.postalCode].filter(Boolean).join(', '), org.phone, org.email].filter(Boolean),
+  });
+  return { status: 200, title: page.title, description: page.description, tags, data, text };
 };
 
 /** Addresses for sitemap.xml */
@@ -210,4 +224,6 @@ const sitemapEntries = async () => {
   ].map((entry) => ({ ...entry, url: `${base()}${encodeURI(entry.path)}` }));
 };
 
-module.exports = { forPath, sitemapEntries, base };
+const llmsText = async () => pageText.llms({ ...(await settings()), base: base() });
+
+module.exports = { forPath, sitemapEntries, llmsText, base };
