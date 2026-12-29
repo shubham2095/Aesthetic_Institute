@@ -4,6 +4,7 @@ const conference = require('../services/conference.service');
 const { hero, testimonials, alumni } = require('../services/content.service');
 const courses = require('../services/course.service');
 const leads = require('../services/lead.service');
+const seo = require('../services/seo.service');
 const settings = require('../services/setting.service');
 const { ok, list, created } = require('../utils/respond');
 
@@ -22,6 +23,7 @@ const submit = (create) => async (req, res) => {
 
 module.exports = {
   bootstrap,
+  seo: async (req, res) => ok(res, await seo.forPath(String(req.query.path || '/').replace(/(.)\/+$/, '$1'))),
   courses: async (req, res) => list(res, await courses.listFiltered(req.query)),
   course: async (req, res) => ok(res, await courses.getByKey(String(req.params.key))),
   blogs: async (req, res) => list(res, await blogs.listByCategory(req.query.category)),

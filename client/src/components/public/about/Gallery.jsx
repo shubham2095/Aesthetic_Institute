@@ -36,7 +36,7 @@ export const Gallery = () => {
               key={index}
               className="break-inside-avoid-column mb-4 md:mb-6 group relative overflow-hidden rounded-[20px] border-[6px] border-white shadow-[0_15px_40px_rgba(0,0,0,0.06)] transition-all duration-500 hover:shadow-2xl hover:border-(--theme-primary)/20 hover:-translate-y-1"
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src={item}
                 alt={`Training session ${index + 1}`}
                 className="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-1000"

@@ -74,7 +74,7 @@ export const AboutSection = () => (
           <div className="about-image-lift relative group w-full max-w-[20rem] sm:max-w-[28rem] md:max-w-[32rem] xl:max-w-none">
             <div className="absolute -inset-2 rounded-[2.2rem] bg-linear-to-br from-[var(--theme-primary)]/10 to-[var(--theme-primary-soft)]/10 blur-xl" />
             <div className="relative overflow-hidden rounded-4xl border border-white/70 bg-white p-2 shadow-[0_24px_60px_rgba(25,7,13,0.14)]">
-              <img
+              <img loading="lazy" decoding="async"
                 src={siteText('home/AboutSection', 'src_home_page_jpeg')}
                 className="h-[20rem] sm:h-[28rem] md:h-[34rem] xl:h-[38rem] w-full rounded-3xl object-cover object-[center_35%] transition-transform duration-700 group-hover:scale-105"
                 alt={siteText('home/AboutSection', 'about_us')}

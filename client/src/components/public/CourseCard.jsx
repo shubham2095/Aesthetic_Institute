@@ -7,7 +7,7 @@ export const CourseCard = ({ course, index }) => {
     <div className="group relative flex flex-col overflow-hidden rounded-[28px] border border-[var(--theme-border)] bg-linear-to-b from-white via-[#fff9fb] to-[var(--theme-surface)] h-full transition-[box-shadow,border-color] duration-500 hover:border-[var(--theme-primary-soft)] hover:shadow-[0_28px_60px_rgba(90,16,35,0.16)]">
       <div className="w-full h-56 sm:h-52 overflow-hidden relative shrink-0">
         <div className="absolute inset-0 bg-linear-to-t from-[var(--theme-primary)]/35 via-[var(--theme-primary)]/10 to-transparent group-hover:from-[var(--theme-primary)]/10 group-hover:via-transparent transition-colors duration-700 z-10" />
-        <img
+        <img loading="lazy" decoding="async"
           src={l}
           alt={course.title}
           onError={(event) => {

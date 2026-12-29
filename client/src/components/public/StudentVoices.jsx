@@ -85,7 +85,7 @@ export const StudentVoices = () => {
               <div className="mb-6 h-px w-full bg-[var(--theme-border)]" />
               <div className="flex items-center gap-4">
                 <div className="relative shrink-0">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={resolveJournalImage(item.image)}
                     alt={item.name}
                     className="h-14 w-14 rounded-full border border-[var(--theme-border)] object-cover"

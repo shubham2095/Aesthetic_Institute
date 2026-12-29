@@ -9,7 +9,7 @@ export const ProgrammeFooter = () => (
     <div className="mx-auto max-w-[1240px] px-4 sm:px-6">
       <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr] lg:gap-11">
         <div>
-          <img
+          <img loading="lazy" decoding="async"
             src={siteText('programme/ProgrammeFooter', 'src_logo_webp')}
             width={150}
             height={150}

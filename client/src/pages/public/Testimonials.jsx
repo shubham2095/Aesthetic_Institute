@@ -95,7 +95,7 @@ export const TestimonialWall = () => {
               <div className="mt-auto flex items-center gap-5 pt-8 border-t border-(--theme-border)/30">
                 <div className="relative">
                   <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-white shadow-md ring-1 ring-(--theme-border)/50">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={resolveTestimonialImage(item.image)}
                       alt={item.name}
                       className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700"

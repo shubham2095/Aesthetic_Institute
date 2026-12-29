@@ -1,12 +1,12 @@
 import { Handshake } from 'lucide-react';
 import { siteText, withExtras } from '@/context/content.js';
 export const STRENGTHS = withExtras(siteText('home/StrengthsSection', 'STRENGTHS'), [{ icon: (
-      <img
+      <img loading="lazy" decoding="async"
         src="/uploads/university-of-messina.PNG"
         alt={siteText('home/StrengthsSection', 'university_of_messina')}
         className="w-[80px] h-[80px] object-contain scale-[1.5]"
       />
-    ) }, { icon: '🏥' }, { icon: <img src="/uploads/bwssc-logo.png" alt={'B&WSSC'} className="w-[80px] h-[80px] object-contain" /> }, { icon: '🗺️' }, { icon: '👨‍⚕️' }, { icon: <Handshake className="w-10 h-10" /> }]);
+    ) }, { icon: '🏥' }, { icon: <img loading="lazy" decoding="async" src="/uploads/bwssc-logo.png" alt={'B&WSSC'} className="w-[80px] h-[80px] object-contain" /> }, { icon: '🗺️' }, { icon: '👨‍⚕️' }, { icon: <Handshake className="w-10 h-10" /> }]);
 export const STRENGTH_STATS = siteText('home/StrengthsSection', 'STRENGTH_STATS');
 export const StrengthsSection = () => (
   <>

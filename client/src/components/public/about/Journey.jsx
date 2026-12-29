@@ -2,7 +2,7 @@ import { Award, BadgeCheck, Star, Trophy, Users } from 'lucide-react';
 import { siteText, withExtras } from '@/context/content.js';
 export const Journey = () => {
   const e = withExtras(siteText('about/Journey', 'e'), [{ icon: <Star size={20} /> }, { icon: (
-        <img
+        <img loading="lazy" decoding="async"
           src="/uploads/university-of-messina.PNG"
           alt={siteText('about/Journey', 'university_of_messina')}
           className="w-[80px] h-[80px] object-contain scale-[1.5]"

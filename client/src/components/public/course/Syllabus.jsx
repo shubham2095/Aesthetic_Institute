@@ -43,7 +43,7 @@ export const CourseSyllabus = ({ curriculum }) => (
             <div className="absolute inset-0 bg-white/20 translate-x-[-150%] skew-x-[-25deg] group-hover:translate-x-[250%] transition-transform duration-[1200ms] ease-out z-0 pointer-events-none rounded-[48px]" />
             <div className="relative z-10 flex flex-col h-full flex-1">
               <div className="relative h-64 md:h-72 w-full overflow-hidden rounded-[38px] border border-white/80 bg-white shadow-inner">
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="h-full w-full object-cover transform duration-1000 ease-out group-hover:scale-110"

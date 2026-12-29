@@ -39,15 +39,6 @@ export function resolveFacconImage(e) {
       : `${ASSET_URL}${r.startsWith('/') ? '' : '/'}${r}`
     : '';
 }
-export function resolveShareImage(e, r) {
-  const i = r || (typeof window < 'u' ? window.location.origin : '');
-  const l = e || FALLBACK_LOGO;
-  return l.startsWith('http://') || l.startsWith('https://')
-    ? l
-    : l.startsWith('/uploads') || l.startsWith('/static')
-      ? `${ASSET_URL}${l}`
-      : `${i}${l.startsWith('/') ? l : `/${l}`}`;
-}
 export function unwrapConference(e) {
   return !e || typeof e != 'object'
     ? null
@@ -235,10 +226,4 @@ export function initials(e) {
         .join('')
         .toUpperCase()
     : '?';
-}
-export function setMeta(e, r, i = false) {
-  const l = i ? 'property' : 'name';
-  let c = document.querySelector(`meta[${l}="${e}"]`);
-  c || ((c = document.createElement('meta')), c.setAttribute(l, e), document.head.appendChild(c));
-  c.setAttribute('content', r);
 }

@@ -17,6 +17,7 @@ const cookieParser = require('cookie-parser');
 const { sequelize } = require('./models');
 const routes = require('./routes');
 const media = require('./controllers/media.controller');
+const pages = require('./controllers/page.controller');
 const { apiLimiter } = require('./middleware/rateLimit');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 const { runMigrations, runSeeders } = require('./utils/migrator');
@@ -49,20 +50,29 @@ app.use(cookieParser());
 app.use('/uploads', media.serve, notFound);
 app.use('/api', (req, res, next) => { res.set('X-Robots-Tag', 'noindex'); next(); }, apiLimiter, routes, notFound);
 
+app.get('/robots.txt', pages.robots);
+app.get('/sitemap.xml', pages.sitemap);
+
 // The built website and admin panel (one React app)
 const distDir = path.join(env.rootDir, 'client', 'dist');
 if (fs.existsSync(distDir)) {
+  // Built files have the content's fingerprint in their name, so they can be kept for a year
+  app.use('/assets', express.static(path.join(distDir, 'assets'), { maxAge: '1y', immutable: true }), notFound);
   app.use(express.static(distDir, { index: false, maxAge: '1h' }));
+  const renderPage = pages.renderPage(path.join(distDir, 'index.html'));
   app.get(/.*/, (req, res, next) => {
-    // Missing files are a 404, not the home page
+    // Missing files are a 404, not a page
     if (path.extname(req.path)) return next();
-    res.set('Cache-Control', 'no-cache').sendFile(path.join(distDir, 'index.html'));
+    return renderPage(req, res);
   });
 }
 
 app.use(errorHandler);
 
 const start = async () => {
+  if (env.isProd && /localhost|127\.0\.0\.1/.test(env.clientUrl)) {
+    console.warn('[server] CLIENT_URL is a local address: search engines would be sent to it. Set it to the real domain.');
+  }
   // Listen first: Hostinger expects listen() within a few seconds of boot
   const server = app.listen(env.port, (error) => {
     if (error) throw error;

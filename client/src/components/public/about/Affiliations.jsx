@@ -34,12 +34,12 @@ export const Affiliations = () => {
               className="affil-card w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.4rem)] group p-10 bg-white/70 backdrop-blur-md border border-(--theme-border) rounded-3xl hover:border-(--theme-primary) hover:shadow-[0_40px_80px_-15px_rgba(90,16,35,0.1)] transition-all duration-500 relative overflow-hidden flex flex-col"
             >
               <div className="absolute -bottom-6 -right-6 opacity-[0.07] group-hover:opacity-[0.14] transform scale-[3] group-hover:scale-[3.5] transition-all duration-700 z-0">
-                <img src={item.img} alt="" className="w-16 h-16 object-contain" />
+                <img loading="lazy" decoding="async" src={item.img} alt="" className="w-16 h-16 object-contain" />
               </div>
               <div className="relative z-10 flex flex-col">
                 <div className="flex items-center gap-5 mb-6">
                   <div className="affil-icon w-14 h-14 md:w-16 md:h-16 shrink-0 rounded-full bg-white flex items-center justify-center overflow-hidden">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={item.img}
                       alt={item.alt}
                       className="w-full h-full object-contain"

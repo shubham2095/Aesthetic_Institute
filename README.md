@@ -57,6 +57,14 @@ npm run dev
 | `npm run db:setup` | All three above |
 | `npm run db:reset` | **Deletes every table**, including leads, certificates, uploads and admin logins, then loads the starting content. Blocked when `NODE_ENV=production` |
 
+## Search engines (SEO)
+
+- Set `CLIENT_URL` to the real domain on the live server. Canonical links, `sitemap.xml` and `robots.txt` use it.
+- Page titles and descriptions: Admin → Website Content → **Seo** → Pages. Business name, address, phone and share picture: **Seo** → Organisation.
+- Course and blog pages build their own title and description from the course or blog. Programme pages use Website Content → Data → Programmes.
+- The page tags are added by the server, so check them with `npm run build` and `npm start`, then view a page's source.
+- If you already had a database before these tags were added, run `npm run db:seed` once.
+
 ## Back up
 
 The database holds everything, so one file is a full backup:

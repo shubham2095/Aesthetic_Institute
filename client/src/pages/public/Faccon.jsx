@@ -31,8 +31,6 @@ import {
   fetchConference,
   formatEventDate,
   formatEventDates,
-  resolveShareImage,
-  setMeta,
   submitFacconInquiry,
 } from '@/services/faccon.js';
 import { useCallback, useEffect, useMemo, useState } from 'react';
@@ -114,30 +112,6 @@ export const FacconPage = () => {
       ended: false,
     };
   }, [E, now]);
-  useEffect(() => {
-    if (!conference?.conference) return;
-    const M = conference.conference;
-    const ee =
-      [(conference.hero?.edition || `${M.short_name} 2027`).replace(/2026/g, '2027'), M.hosted_by]
-        .filter(Boolean)
-        .join(' | ') || `${M.short_name} 2027 | ${M.hosted_by}`;
-    document.title = ee;
-    const se = M.description || '';
-    const V = se.slice(0, 200) + (se.length > 200 ? '…' : '');
-    const W = typeof window < 'u' ? window.location.origin : '';
-    const F = `${W}/faccon27`;
-    const re = resolveShareImage(conference.og_image_path, W);
-    setMeta('description', V);
-    setMeta('og:title', ee, true);
-    setMeta('og:description', V, true);
-    setMeta('og:type', 'website', true);
-    setMeta('og:url', F, true);
-    setMeta('og:image', re, true);
-    setMeta('twitter:card', 'summary_large_image');
-    setMeta('twitter:title', ee);
-    setMeta('twitter:description', V);
-    setMeta('twitter:image', re);
-  }, [conference]);
   const $ = async (event) => {
     event.preventDefault();
     setIsSending(true);

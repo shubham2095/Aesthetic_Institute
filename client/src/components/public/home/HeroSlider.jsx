@@ -1,12 +1,29 @@
 import { getBoot } from '@/context/content.js';
+import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper/modules';
 import { Link } from 'react-router';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { useEnrollModal } from '@/context/EnrollModal.jsx';
 import { siteText } from '@/context/content.js';
+
+const Heading = ({ index, ...props }) => (index === 0 ? <h1 {...props} /> : <h2 {...props} />);
+
+/** True once the page has loaded, so the large video does not hold back the text and pictures. */
+function usePageLoaded() {
+  const [loaded, setLoaded] = useState(() => document.readyState === 'complete');
+  useEffect(() => {
+    if (loaded) return undefined;
+    const done = () => setLoaded(true);
+    window.addEventListener('load', done);
+    return () => window.removeEventListener('load', done);
+  }, [loaded]);
+  return loaded;
+}
+
 export const HeroSlider = () => {
   const { openEnrollModal } = useEnrollModal();
+  const pageLoaded = usePageLoaded();
   // Slides are loaded before the first page is drawn (see main.jsx)
   const slides = getBoot().slides.map((item) => ({
     badge: item.tagline || '',
@@ -43,9 +60,16 @@ export const HeroSlider = () => {
           <SwiperSlide key={index}>
             <div className="flex flex-col lg:block w-full h-full bg-transparent lg:bg-transparent">
               <div className="relative w-full h-[45vh] sm:h-[50vh] lg:h-full lg:absolute lg:inset-0 bg-cover bg-center shrink-0">
-                <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover">
-                  <source src={siteText('home/HeroSlider', 'src_web_page_mp4')} type="video/mp4" />
-                </video>
+                <video
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="none"
+                  poster={item.image}
+                  src={pageLoaded ? siteText('home/HeroSlider', 'src_web_page_mp4') : undefined}
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
                 <div className="absolute inset-0 bg-black/10 lg:bg-black/25" />
                 <div className="absolute inset-0 hidden lg:block bg-linear-to-r from-[#111111]/88 via-[#111111]/35 to-transparent" />
                 <div className="absolute inset-0 hidden lg:block bg-linear-to-t from-black/50 via-transparent to-black/10" />
@@ -58,9 +82,10 @@ export const HeroSlider = () => {
                   <span className="inline-flex items-center rounded-full border border-(--theme-primary)/20 bg-(--theme-primary)/10 text-(--theme-primary) lg:border-white/25 lg:bg-white/10 lg:text-white/90 px-3.5 py-1.5 text-[8.5px] sm:text-[9.5px] md:text-[11px] font-black uppercase tracking-[0.25em] backdrop-blur-md">
                     {item.badge}
                   </span>
-                  <h1 className="mt-3 md:mt-5 max-w-2xl mx-auto lg:mx-0 text-[1.85rem] sm:text-4xl md:text-6xl lg:text-6xl font-bold leading-[1.1] md:leading-[0.95] tracking-tight md:tracking-[-0.04em] text-gray-900 lg:text-white uppercase">
+                  {/* A page has one h1: the first slide. The others look the same */}
+                  <Heading index={index} className="mt-3 md:mt-5 max-w-2xl mx-auto lg:mx-0 text-[1.85rem] sm:text-4xl md:text-6xl lg:text-6xl font-bold leading-[1.1] md:leading-[0.95] tracking-tight md:tracking-[-0.04em] text-gray-900 lg:text-white uppercase">
                     {item.title}
-                  </h1>
+                  </Heading>
                   <p className="mt-3 md:mt-5 max-w-xl mx-auto lg:mx-0 text-[13px] sm:text-base md:text-xl font-medium lg:font-light text-gray-700 lg:text-white/85 leading-relaxed">
                     {item.description}
                   </p>

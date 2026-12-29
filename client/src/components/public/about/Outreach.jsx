@@ -69,7 +69,7 @@ export const Outreach = () => (
                 className="flex items-center gap-3 text-xs font-bold tracking-widest text-(--theme-text) uppercase opacity-70 group-hover:opacity-100 group-hover:text-[var(--theme-primary)] transition-all"
               >
                 {item.includes('Messina') ? (
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={siteText('about/Outreach', 'src_university_of_messina_png')}
                     alt={siteText('about/Outreach', 'university_of_messina')}
                     className="w-12 h-12 object-contain"

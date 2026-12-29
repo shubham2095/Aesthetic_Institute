@@ -282,7 +282,7 @@ export const SpotlightReels = ({ endpoint = 'testimonials', limit, viewMoreHref 
                   className="relative w-full aspect-video block overflow-hidden bg-black cursor-pointer"
                   aria-label={`Watch testimonial from ${item.name}`}
                 >
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={v(item.videoUrl, item.image)}
                     alt={item.name}
                     className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1500 ease-out"

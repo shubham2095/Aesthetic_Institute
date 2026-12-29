@@ -96,35 +96,35 @@ export const MilestonesSection = () => (
   </section>
 );
 export const MilestoneIconA = () => (
-  <img
+  <img loading="lazy" decoding="async"
     src={siteText('home/MilestonesSection', 'src_university_of_messina_png')}
     alt={siteText('home/MilestonesSection', 'university_of_messina')}
     className="aff-icon-svg w-[100px] h-[100px] object-contain relative z-10 transition-all duration-300 scale-[1.4]"
   />
 );
 export const MilestoneIconB = () => (
-  <img
+  <img loading="lazy" decoding="async"
     src={siteText('home/MilestonesSection', 'src_iso_logo_png')}
     alt={siteText('home/MilestonesSection', 'iso_9001')}
     className="aff-icon-svg w-[100px] h-[100px] object-contain relative z-10 transition-all duration-300 scale-[1.15]"
   />
 );
 export const MilestoneIconC = () => (
-  <img
+  <img loading="lazy" decoding="async"
     src={siteText('home/MilestonesSection', 'src_fist_logo_png')}
     alt={siteText('home/MilestonesSection', 'federation_of_international_skill_traini')}
     className="aff-icon-svg w-[100px] h-[100px] object-contain relative z-10 transition-all duration-300 scale-[1.4]"
   />
 );
 export const MilestoneIconD = () => (
-  <img
+  <img loading="lazy" decoding="async"
     src={siteText('home/MilestonesSection', 'src_skill_india_png')}
     alt={siteText('home/MilestonesSection', 'skill_india')}
     className="aff-icon-svg w-[60px] h-[60px] object-contain relative z-10 transition-all duration-300"
   />
 );
 export const MilestoneIconE = () => (
-  <img
+  <img loading="lazy" decoding="async"
     src={siteText('home/MilestonesSection', 'src_nsdc_png')}
     alt={siteText('home/MilestonesSection', 'nsdc_india')}
     className="aff-icon-svg w-[60px] h-[60px] object-contain relative z-10 transition-all duration-300"

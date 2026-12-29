@@ -165,7 +165,7 @@ export const TeamPage = () => {
               boxShadow: '0 4px 20px rgba(90,16,35,0.08)',
             }}
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={siteText('pages/Team', 'src_bwssc_logo_png')}
               alt={siteText('pages/Team', 'b_wssc')}
               style={{
@@ -206,7 +206,7 @@ export const TeamPage = () => {
                   }}
                 >
                   <div className="tm-photo">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={l}
                       alt={item.name}
                       style={{

@@ -5,6 +5,7 @@ const validate = require('../middleware/validate');
 const schemas = require('../validators/public.validators');
 
 router.get('/bootstrap', controller.bootstrap);
+router.get('/seo', controller.seo);
 router.get('/courses', controller.courses);
 router.get('/courses/:key', controller.course);
 router.get('/blogs', controller.blogs);

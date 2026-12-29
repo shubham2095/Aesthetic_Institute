@@ -6,7 +6,7 @@ export const JournalCard = ({ post }) => (
   <div className="group bg-white flex flex-col h-full transition-all duration-500 hover:-rotate-1 hover:shadow-[0_28px_70px_rgba(25,7,13,0.14)] rounded-[18px] overflow-hidden border border-(--theme-border) relative">
     <div className="w-full relative h-52 overflow-hidden">
       <div className="absolute inset-0 bg-linear-to-t from-(--theme-text)/40 via-(--theme-text)/5 to-transparent group-hover:opacity-0 transition-opacity duration-500 z-10 pointer-events-none" />
-      <img
+      <img loading="lazy" decoding="async"
         src={post.image}
         alt={post.title}
         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"

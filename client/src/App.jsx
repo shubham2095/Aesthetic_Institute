@@ -25,6 +25,8 @@ const TermsPage = lazyPage(() => import('@/pages/public/TermsConditions.jsx'), '
 const TestimonialsPage = lazyPage(() => import('@/pages/public/Testimonials.jsx'), 'TestimonialsPage');
 const VerifyCertificatePage = lazyPage(() => import('@/pages/public/VerifyCertificate.jsx'), 'VerifyCertificatePage');
 
+const NotFoundPage = lazy(() => import('./pages/public/NotFound.jsx').then((m) => ({ default: m.NotFoundPage })));
+
 export default function App() {
   return (
         <Routes>
@@ -58,7 +60,7 @@ export default function App() {
           {PROGRAMMES.filter((programme) => programme.slug).map((programme) => (
             <Route key={programme.id} path={programme.slug} element={<ProgrammePage programmeId={programme.id} />} />
           ))}
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
   );

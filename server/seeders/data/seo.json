@@ -1,0 +1,36 @@
+{
+  "seo/organisation": {
+    "name": "Aesthetic Institute of India",
+    "logo": "/uploads/home1/logo.webp",
+    "shareImage": "/uploads/home-page.jpeg",
+    "phone": "+91 99539 31000",
+    "email": "aestheticinstituteindia@gmail.com",
+    "street": "AE-192, Shalimar Bagh",
+    "city": "Delhi",
+    "postalCode": "110088",
+    "country": "IN",
+    "socialLinks": [
+      "https://www.facebook.com/aestheticinstituteofindia",
+      "https://www.instagram.com/aestheticinstitute_mridu/",
+      "https://www.youtube.com/@dr.mridumiglani7593"
+    ]
+  },
+  "seo/pages": {
+    "pages": [
+      { "path": "/", "title": "Aesthetic Institute of India | Aesthetic Courses in Delhi", "description": "Hands-on aesthetic and cosmetology courses in Shalimar Bagh, Delhi: injectables, PMU, laser, hair transplant and facial aesthetics. Enquire about admission." },
+      { "path": "/about", "title": "About Us | Aesthetic Institute of India, Delhi", "description": "Know the Aesthetic Institute of India in Delhi: our journey, clinical training approach, affiliations and outreach in aesthetic medicine education." },
+      { "path": "/courses", "title": "Aesthetic and Cosmetology Courses in Delhi | AII", "description": "Compare courses in facial aesthetics, cosmetology, injectables, PMU, hair transplant and skin therapy at the Aesthetic Institute of India, Delhi." },
+      { "path": "/courses-details", "title": "Mastership in Facial Aesthetics Course | AII Delhi", "description": "Overview, curriculum, batch details and FAQs for the Mastership in Facial Aesthetics at the Aesthetic Institute of India, Delhi." },
+      { "path": "/team", "title": "Our Faculty and Team | Aesthetic Institute of India", "description": "Meet the founder, faculty and international mentors who lead clinical training at the Aesthetic Institute of India, Delhi." },
+      { "path": "/testimonials", "title": "Student Testimonials | Aesthetic Institute of India", "description": "Read and watch what students say about hands-on aesthetic training at the Aesthetic Institute of India, Delhi." },
+      { "path": "/alumni", "title": "Alumni Videos | Aesthetic Institute of India", "description": "Watch alumni of the Aesthetic Institute of India share their training experience and their journeys in aesthetic practice." },
+      { "path": "/blogs", "title": "Aesthetic Medicine Blog | Aesthetic Institute of India", "description": "Articles on aesthetic medicine, skin, hair and laser treatments from the Aesthetic Institute of India." },
+      { "path": "/contact", "title": "Contact Us | Aesthetic Institute of India, Shalimar Bagh", "description": "Contact admissions at AE-192, Shalimar Bagh, Delhi-110088. Call +91 99539 31000 for course details, fees and batch dates." },
+      { "path": "/careers", "title": "Careers | Aesthetic Institute of India, Delhi", "description": "Job openings and opportunities to work with the Aesthetic Institute of India in Delhi." },
+      { "path": "/verify-certificate", "title": "Verify a Certificate | Aesthetic Institute of India", "description": "Check and download a certificate issued by the Aesthetic Institute of India using the certificate number." },
+      { "path": "/privacy-policy", "title": "Privacy Policy | Aesthetic Institute of India", "description": "How the Aesthetic Institute of India collects, uses and protects your personal information." },
+      { "path": "/terms-conditions", "title": "Terms and Conditions | Aesthetic Institute of India", "description": "Terms and conditions for using the website and services of the Aesthetic Institute of India." },
+      { "path": "/refund-policy", "title": "Refund and Cancellation Policy | Aesthetic Institute of India", "description": "Refund and cancellation rules for courses at the Aesthetic Institute of India." }
+    ]
+  }
+}
