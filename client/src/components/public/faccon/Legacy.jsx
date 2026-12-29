@@ -79,7 +79,7 @@ export function FacconLegacy({ data }) {
               >
                 <div className="absolute inset-0 bg-linear-to-tr from-[var(--theme-primary)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                 <img
-                  src={`/${data[activeIndex].folder}/${item}`}
+                  src={`/uploads/${data[activeIndex].folder}/${item}`}
                   alt={`Faccon ${data[activeIndex].year} ${index + 1}`}
                   className="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-[1200ms] ease-out"
                   loading="lazy"

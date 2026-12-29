@@ -17,4 +17,4 @@ const createOnce = async (Model, where, values) => {
   return true;
 };
 
-module.exports = { createOnce };
+module.exports = { createOnce, utc };
