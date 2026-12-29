@@ -19,7 +19,8 @@
     "db:setup": "node server/utils/dbTasks.js setup",
     "db:reset": "node server/utils/dbTasks.js reset",
     "admin:create": "node server/utils/createAdmin.js",
-    "mail:test": "node server/utils/testMail.js"
+    "mail:test": "node server/utils/testMail.js",
+    "db:import": "node server/utils/importOldData.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

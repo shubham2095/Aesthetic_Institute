@@ -76,6 +76,16 @@ npm run mail:test
 
 Restart the server after changing `.env`. At most 60 emails are sent per hour, so a flood of fake forms cannot fill the inbox.
 
+## Data from the old website
+
+Unzip the old database export outside the project (it holds personal details), then:
+
+```powershell
+npm run db:import -- "C:\path\to\database"
+```
+
+It adds certificates (with their pictures) and enquiry, FACCON and enrolment entries that are not here yet. Payment records are not imported.
+
 ## Back up
 
 The database holds everything, so one file is a full backup:
