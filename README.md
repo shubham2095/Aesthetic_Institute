@@ -13,14 +13,10 @@ All pictures, videos and website data are stored in MySQL. See [ARCHITECTURE.md]
 
 Needs Node.js 22.22 or newer and MySQL (XAMPP is fine; start MySQL first).
 
-Install both sets of packages:
+Install the packages (this also installs the website's packages and builds it):
 
 ```powershell
 npm install
-```
-
-```powershell
-npm install --prefix client
 ```
 
 Copy `.env.example` to `.env` and set `JWT_SECRET` to any random text of 32 characters or more. Skip this if `.env` already exists.
@@ -98,12 +94,10 @@ C:\xampp\mysql\bin\mysqldump.exe --host=127.0.0.1 -u root --hex-blob aesthetic_i
 
 Set these variables on the server: `NODE_ENV=production`, `CLIENT_URL=https://your-domain`, the `DB_` details and a new `JWT_SECRET`. For the first start, also set `RUN_MIGRATIONS=true` and `RUN_SEEDS=true` if you cannot run commands there.
 
-```powershell
-npm install
-```
+`npm install` also builds the website (`client/dist`), so hosting that offers no build command, such as Hostinger's Express setup, needs nothing extra.
 
 ```powershell
-npm run build
+npm install
 ```
 
 ```powershell

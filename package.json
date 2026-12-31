@@ -12,6 +12,7 @@
     "dev:server": "nodemon --watch server --ignore server/seeders server/server.js",
     "dev:client": "npm run dev --prefix client",
     "build": "npm install --prefix client --include=dev && npm run build --prefix client",
+    "postinstall": "npm run build",
     "start": "node server/server.js",
     "db:create": "node server/utils/dbTasks.js create",
     "db:migrate": "node server/utils/dbTasks.js migrate",
